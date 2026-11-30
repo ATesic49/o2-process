@@ -89,7 +89,6 @@ export default function ResenjaPage() {
             <h2 className="text-2xl font-semibold md:text-3xl">
               Oblasti primene
             </h2>
-            <span className="text-sm text-blue-950/50">07 rešenja</span>
           </div>
           <div className="grid gap-5">
             {resenja.map((resenje) => (

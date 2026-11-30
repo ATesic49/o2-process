@@ -194,10 +194,6 @@ export default function ScadaPage() {
                   key={usluga.naslov}
                   className="group relative overflow-hidden border border-blue-950/10 bg-white p-5"
                 >
-                  <span className="absolute right-5 top-5 text-xs font-medium text-green-700/50">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-
                   <Icon
                     size={25}
                     strokeWidth={1.6}

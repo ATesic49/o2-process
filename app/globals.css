@@ -1,58 +1,58 @@
 @import "tailwindcss";
 
 :root {
-	--background: #ffffff;
-	--foreground: #171717;
+  --background: #ffffff;
+  --foreground: #171717;
 }
 
 @theme inline {
-	/* Blue */
-	--font-sans: var(--font-aptos), Arial, sans-serif;
-	--color-blue-50: #e6f5f9;
-	--color-blue-100: #ccebf3;
-	--color-blue-200: #99d7e7;
-	--color-blue-300: #66c3db;
-	--color-blue-400: #33a6c6;
-	--color-blue-500: #0089b1;
-	--color-blue-600: #007a9f;
-	--color-blue-700: #006c8c;
-	--color-blue-800: #005b76;
-	--color-blue-900: #004d64;
-	--color-blue-950: #003e50;
+  /* Blue */
+  --font-sans: var(--font-aptos), Arial, sans-serif;
+  --color-blue-50: #e6f5f9;
+  --color-blue-100: #ccebf3;
+  --color-blue-200: #99d7e7;
+  --color-blue-300: #66c3db;
+  --color-blue-400: #33a6c6;
+  --color-blue-500: #0089b1;
+  --color-blue-600: #007a9f;
+  --color-blue-700: #006c8c;
+  --color-blue-800: #005b76;
+  --color-blue-900: #004d64;
+  --color-blue-950: #003e50;
 
-	/* Green */
-	--color-green-50: #f2fbea;
-	--color-green-100: #e3f6d3;
-	--color-green-200: #c5eda6;
-	--color-green-300: #a2df68;
-	--color-green-400: #85cf43;
-	--color-green-500: #69b82d;
-	--color-green-600: #529d24;
-	--color-green-700: #3e801c;
-	--color-green-800: #306219;
-	--color-green-900: #234817;
-	--color-green-950: #12290b;
+  /* Green */
+  --color-green-50: #f2fbea;
+  --color-green-100: #e3f6d3;
+  --color-green-200: #c5eda6;
+  --color-green-300: #a2df68;
+  --color-green-400: #85cf43;
+  --color-green-500: #69b82d;
+  --color-green-600: #529d24;
+  --color-green-700: #3e801c;
+  --color-green-800: #306219;
+  --color-green-900: #234817;
+  --color-green-950: #12290b;
 
-	/* Gray */
-	--color-gray-50: #fafafa;
-	--color-gray-100: #f4f4f4;
-	--color-gray-200: #e5e5e5;
-	--color-gray-300: #d1d1d1;
-	--color-gray-400: #bcbcbc;
-	--color-gray-500: #a4a3a3;
-	--color-gray-600: #777777;
-	--color-gray-700: #555555;
-	--color-gray-800: #383838;
-	--color-gray-900: #202020;
-	--color-gray-950: #101010;
+  /* Gray */
+  --color-gray-50: #fafafa;
+  --color-gray-100: #f4f4f4;
+  --color-gray-200: #e5e5e5;
+  --color-gray-300: #d1d1d1;
+  --color-gray-400: #bcbcbc;
+  --color-gray-500: #a4a3a3;
+  --color-gray-600: #777777;
+  --color-gray-700: #555555;
+  --color-gray-800: #383838;
+  --color-gray-900: #202020;
+  --color-gray-950: #101010;
 
-	--color-background: var(--background);
-	--color-foreground: var(--foreground);
-	--font-sans: var(--font-geist-sans);
-	--font-mono: var(--font-geist-mono);
-	--font-logo: var(--font-osfalt);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-logo: var(--font-osfalt);
 }
 .strela {
-	clip-path: polygon(0 0, 56% 0, 50% 0, 100% 50%, 50% 100%, 50% 100%, 0 100%);
+  clip-path: polygon(0 0, 56% 0, 50% 0, 100% 50%, 50% 100%, 50% 100%, 0 100%);
 }
 @import "tailwindcss";
