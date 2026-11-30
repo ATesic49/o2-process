@@ -32,7 +32,7 @@ nasaLista.push(list[0]);
 nasaLista.push(list[1]);
 nasaLista.push(list[3]);
 nasaLista.push(list[5]);
-
+const max = 8;
 const Kartica = ({ children }: { children: React.ReactNode }) => {
 	return (
 		<div className="flex col-span-2 justify-start w-full items-center text-left text-balance -py-1 my-2">
@@ -41,28 +41,9 @@ const Kartica = ({ children }: { children: React.ReactNode }) => {
 	);
 };
 
-const TextHandler = ({ chts }: { chts: string }) => {
-	const [hover, setHover] = useState(false);
-
-	if (!chts) return null;
-
-	const isLong = chts.length > 30;
-	const prikazaniTekst = isLong && !hover ? chts.slice(0, 30) + "..." : chts;
-
-	return (
-		<span
-			onMouseEnter={() => setHover(true)}
-			onMouseLeave={() => setHover(false)}
-		>
-			{prikazaniTekst}
-		</span>
-	);
-};
-
 const NavMeni = ({
 	otvoren,
 	ime,
-	setOtvoren,
 	birac,
 	setBirac,
 }: {
@@ -83,59 +64,6 @@ const NavMeni = ({
 	}, [desnoState]);
 
 	return (
-		// <AnimatePresence>
-		// 	{otvoren && (
-		// 		<motion.div
-		// 			className="absolute right-0 top-full h-screen bg-blue-100 z-1000 grid grid-cols-4  content-start p-8 left-0 gap-4 gap-x-8"
-		// 			initial={{ opacity: 0, y: -20 }}
-		// 			animate={{ opacity: 1, y: 0 }}
-		// 			exit={{ opacity: 0, y: 20 }}
-		// 		>
-		// // 			{listaMenija.map((element) => {
-		// // 				const elNum = listaMenija.indexOf(element);
-		// // 				if (elNum === 2) {
-		// // 					return (
-		// // 						<React.Fragment key={elNum}>
-		// // 							<div
-		// // 								style={{
-		// // 									gridRow: `span ${Math.ceil(listaMenija.length / 2)}`,
-		// // 								}}
-		// // 								className="border-l-2 col-span-3 border-gray-400 w-full"
-		// // 							>
-		// // 								<motion.div
-		// // 									className="w-full py-4 flex flex-col gap-8 p-12"
-		// // 									animate={fade ? { opacity: 0 } : { opacity: 1 }}
-		// // 								>
-		// // 									{listaMenija[desnoState].desno}
-		// // 								</motion.div>
-		// // 							</div>
-		// // 							<Kartica>
-		// // 								<Link
-		// // 									className="text-gray-600  text-left font-semibold text-base hover:underline underline-offset-2"
-		// // 									onMouseEnter={() => setDesnoState(elNum)}
-		// // 									href={`/${ime}/${element.ime.replaceAll(" ", "-").toLowerCase()}`}
-		// // 								>
-		// // 									{element.ime}
-		// // 								</Link>
-		// // 							</Kartica>
-		// // 						</React.Fragment>
-		// // 					);
-		// // 				}
-		// // 				return (
-		// // 					<Kartica key={elNum}>
-		// // 						<Link
-		// // 							onMouseEnter={() => setDesnoState(elNum)}
-		// // 							className="text-gray-600 font-semibold text-base hover:underline underline-offset-2"
-		// // 							href={`/${ime}/${element.ime.replaceAll(" ", "-").toLowerCase()}`}
-		// // 						>
-		// // 							{element.ime}
-		// // 						</Link>
-		// // 					</Kartica>
-		// // 				);
-		// // 			})}
-		// 		</motion.div>
-		// 	)}
-		// </AnimatePresence>
 		<AnimatePresence>
 			{otvoren && (
 				<motion.div className="absolute right-0 top-full h-screen bg-blue-100 z-1000 grid grid-cols-4  md:p-8 lg left-0 gap-4 gap-x-8 overflow-hidden">
@@ -153,27 +81,73 @@ const NavMeni = ({
 					</div>{" "}
 					{listaMenija.length > 1 ? (
 						<>
-							<div className="flex  flex-col gap-4 h-auto items-start justify-start ">
+							{birac == 1 ? (
 								<>
-									{listaMenija.map((element, i) => {
-										return (
-											<Link
-												onMouseOver={() => setDesnoState(i)}
-												key={i}
-												href={`/${handleSlug(list[birac].replaceAll(" ", "-"))}/${handleSlug(element.ime.replaceAll(" ", "-"))}`}
-												className={desnoState == i ? "font-medium" : " "}
-											>
-												{element.ime}
-											</Link>
-										);
-									})}
+									<div className="flex  flex-col gap-4 h-auto items-start justify-start ">
+										<>
+											{listaMenija.map((element, i) => {
+												if (i < max)
+													return (
+														<Link
+															onMouseOver={() => setDesnoState(i)}
+															key={i}
+															href={`/${handleSlug(list[birac].replaceAll(" ", "-"))}/${handleSlug(element.ime.replaceAll(" ", "-"))}`}
+															className={desnoState == i ? "font-medium" : " "}
+														>
+															{element.ime}
+														</Link>
+													);
+											})}
+										</>
+									</div>{" "}
+									<div className="flex  flex-col gap-4 h-auto items-start justify-start ">
+										<>
+											{listaMenija.map((element, i) => {
+												if (i >= max)
+													return (
+														<Link
+															onMouseOver={() => setDesnoState(i)}
+															key={i}
+															href={`/${handleSlug(list[birac].replaceAll(" ", "-"))}/${handleSlug(element.ime.replaceAll(" ", "-"))}`}
+															className={desnoState == i ? "font-medium" : " "}
+														>
+															{element.ime}
+														</Link>
+													);
+											})}
+										</>
+									</div>{" "}
+									<div className=" ">
+										{listaMenija[desnoState]
+											? listaMenija[desnoState].desno
+											: "dasd"}
+									</div>
 								</>
-							</div>{" "}
-							<div className="col-span-2  ">
-								{listaMenija[desnoState]
-									? listaMenija[desnoState].desno
-									: "dasd"}
-							</div>
+							) : (
+								<>
+									<div className="flex  flex-col gap-4 h-auto items-start justify-start ">
+										<>
+											{listaMenija.map((element, i) => {
+												return (
+													<Link
+														onMouseOver={() => setDesnoState(i)}
+														key={i}
+														href={`/${handleSlug(list[birac].replaceAll(" ", "-"))}/${handleSlug(element.ime.replaceAll(" ", "-"))}`}
+														className={desnoState == i ? "font-medium" : " "}
+													>
+														{element.ime}
+													</Link>
+												);
+											})}
+										</>
+									</div>{" "}
+									<div className="col-span-2  ">
+										{listaMenija[desnoState]
+											? listaMenija[desnoState].desno
+											: "dasd"}
+									</div>
+								</>
+							)}
 						</>
 					) : (
 						// <div className="w-full flex flex-col items-center gap-4 col-span-3 relative">

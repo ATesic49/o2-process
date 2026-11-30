@@ -1,10 +1,12 @@
 "use client";
-
+import o from "@/public/imgs/O.svg";
+import dva from "@/public/imgs/2.svg";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
 import { listaMenija } from "./listeMenija";
+import Image from "next/image";
 
 const linkovi = [
 	"proizvodi",
@@ -57,15 +59,28 @@ export default function MobileNav() {
 	};
 
 	return (
-		<header className="sticky top-0 z-50 bg-blue-50 text-blue-950 lg:hidden">
+		<header className="sticky top-0 z-50 bg-blue-50 text-blue-600 lg:hidden">
 			{/* GORNJI NAVBAR */}
 			<div className="relative z-20 flex h-16 items-center justify-between border-b border-blue-950/10 px-6">
 				<Link
-					href="/"
-					onClick={zatvori}
-					className="font-logo text-4xl font-bold"
+					href={"/"}
+					className={`text-9xl  font-bold  left-8 font-logo gap-1  duration-200  flex items-end py-6 `}
 				>
-					O<span className="text-xl">2</span>
+					<Image
+						src={o}
+						alt="O"
+						width={25.02}
+						height={63.22}
+						className="w-[25px] h-[63px] inline "
+					/>
+
+					<Image
+						src={dva}
+						alt="O"
+						width={12.84}
+						height={20}
+						className={`w-[10.84px] h-[20px] inline-block py-[6px] box-content `}
+					/>
 				</Link>
 
 				{/* HAMBURGER */}
@@ -78,17 +93,17 @@ export default function MobileNav() {
 					className="relative flex h-10 w-10 items-center justify-center"
 				>
 					<span
-						className={`absolute h-0.5 w-7 bg-blue-950 transition-all duration-300 ${
+						className={`absolute h-0.5 w-7 bg-blue-600 transition-all duration-300 ${
 							otvoren ? "rotate-45" : "-translate-y-2"
 						}`}
 					/>
 					<span
-						className={`absolute h-0.5 w-7 bg-blue-950 transition-opacity duration-200 ${
+						className={`absolute h-0.5 w-7 bg-blue-600 transition-opacity duration-200 ${
 							otvoren ? "opacity-0" : "opacity-100"
 						}`}
 					/>
 					<span
-						className={`absolute h-0.5 w-7 bg-blue-950 transition-all duration-300 ${
+						className={`absolute h-0.5 w-7 bg-blue-600 transition-all duration-300 ${
 							otvoren ? "-rotate-45" : "translate-y-2"
 						}`}
 					/>

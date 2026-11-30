@@ -1,72 +1,99 @@
-import React from "react";
-import honeywell from "@/public/imgs/honeywell-logo.svg";
-import badger from "@/public/imgs/PartnerBadger.jpeg";
-import scan from "@/public/imgs/PartnerScan.jpeg";
-import flowtronic from "@/public/imgs/PartnerFlow.jpeg";
-import lacroix from "@/public/imgs/PartnerLacroix.jpeg";
 import Image from "next/image";
-import Link from "next/link";
-const Partneri = () => {
+import { ArrowUpRight } from "lucide-react";
+import badger from "@/public/imgs/PartnerBadger.jpeg";
+import honey from "@/public/imgs/PartnerHoneywell.jpeg";
+import lac from "@/public/imgs/lacroix.jpg";
+import scan from "@/public/imgs/PartnerScan.jpeg";
+import flow from "@/public/imgs/PartnerFlow.jpeg";
+const partners = [
+	{
+		name: "Honeywell",
+		image: "/imgs/PartnerHoneywell.jpeg",
+		description: "Industrijska merna instrumentacija.",
+		href: "https://www.dinel.cz",
+	},
+
+	{
+		name: "Badger Meter",
+		image: badger,
+		description: "Sistemi za merenje protoka.",
+		href: "https://www.badgermeter.com",
+	},
+	{
+		name: "S::CAN",
+		image: scan,
+		description: "Sistemi za analizu kvaliteta vode.",
+		href: "https://www.s-can.at",
+	},
+	{
+		name: "Lacroix",
+		image: lac,
+		description: "Daljinski nadzor i upravljanje.",
+		href: "https://www.lacroix-group.com",
+	},
+
+	{
+		name: "Flow-Tronic",
+		image: flow,
+		description: "Merila protoka.",
+		href: "https://www.flow-tronic.com",
+	},
+];
+
+export default function Partners() {
 	return (
-		<div className="flex flex-col gap-8 w-full p-16 bg-gray-100">
-			<h3 className=" font-semibold mt-4 	 tracking-tight md:text-4xl text-4xl text-neutral-700 hover:underline underline-offset-8 cursor-pointer">
-				Partneri
-			</h3>
-			<div className="grid w-full md:grid-cols-5 gap-4  justify-center p-8 md:bg-white">
-				<Link
-					href={"https://www.honeywell.com/us/en"}
-					className="w-full flex items-center justify-center h-full bg-white"
-				>
-					<Image
-						src={honeywell}
-						alt="Honeywell"
-						className="w-full bg-white p-4 "
-					></Image>
-				</Link>
-				<Link
-					href={"https://www.badgermeter.com/"}
-					className="w-full flex items-center justify-center  col-start bg-white"
-				>
-					<Image
-						src={badger}
-						alt="BadgerMeter"
-						className="w-full p-4  "
-					></Image>
-				</Link>
-				<Link
-					href={"https://www.badgermeter.com/"}
-					className="w-full flex items-center justify-center bg-white"
-				>
-					<Image
-						src={scan}
-						alt="S::can"
-						className="w-full  p-4 "
-					></Image>
-				</Link>
+		<section className="bg-gray-100 py-16 md:py-24">
+			<div className="max-w-7xl mx-auto px-6">
+				<div className="mb-12 text-center">
+					<h2 className="text-3xl md:text-4xl font-semibold text-blue-950">
+						Naši partneri
+					</h2>
 
-				<Link
-					href={"https://www.badgermeter.com/"}
-					className="w-full flex items-center justify-center bg-white"
-				>
-					<Image
-						src={lacroix}
-						alt="Lacroix"
-						className="w-full bg-white object-contain p-4 "
-					></Image>
-				</Link>
-				<Link
-					href={"https://www.flow-tronic.com/"}
-					className="w-full flex items-center justify-center bg-white"
-				>
-					<Image
-						src={flowtronic}
-						alt="Flow-Tronic"
-						className="w-full p-4  "
-					></Image>
-				</Link>
+					<div className="w-14 h-1 bg-green-300 mx-auto mt-4" />
+				</div>
+
+				<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+					{partners.map((partner) => (
+						<article
+							key={partner.name}
+							className="group bg-white border border-gray-200 hover:border-green-300 transition-colors duration-300 flex flex-col p-6"
+						>
+							<div className="relative w-full h-24 mb-6">
+								<Image
+									src={partner.image}
+									alt={partner.name}
+									fill
+									sizes="(max-width: 640px) 90vw, 300px"
+									className="object-contain p-3"
+								/>
+							</div>
+
+							<div className="border-t border-gray-200 pt-5 flex flex-col flex-1">
+								<h3 className="text-xl font-semibold text-blue-950">
+									{partner.name}
+								</h3>
+
+								<p className="text-gray-600 text-sm mt-2 mb-5">
+									{partner.description}
+								</p>
+
+								<a
+									href={partner.href}
+									target="_blank"
+									rel="noopener noreferrer"
+									className="mt-auto flex items-center gap-2 text-sm text-green-700 w-fit"
+								>
+									Posetite sajt
+									<ArrowUpRight
+										size={16}
+										className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"
+									/>
+								</a>
+							</div>
+						</article>
+					))}
+				</div>
 			</div>
-		</div>
+		</section>
 	);
-};
-
-export default Partneri;
+}

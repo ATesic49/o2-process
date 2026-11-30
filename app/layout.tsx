@@ -1,8 +1,31 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Poppins, Oswald } from "next/font/google";
 import "./globals.css";
+import localFont from "next/font/local";
 import NavBar from "./components/NavBar";
-
+import Footer from "./Footer";
+import MobileNav from "./components/MobileNav";
+const aptos = localFont({
+	src: [
+		{
+			path: "./fonts/Aptos.ttf",
+			weight: "400",
+			style: "normal",
+		},
+		{
+			path: "./fonts/Aptos-Bold.ttf",
+			weight: "700",
+			style: "normal",
+		},
+		{
+			path: "./fonts/Aptos-Italic.ttf",
+			weight: "400",
+			style: "italic",
+		},
+	],
+	variable: "--font-aptos",
+	display: "swap",
+});
 const geistSans = Geist({
 	variable: "--font-geist-sans",
 	subsets: ["latin"],
@@ -33,10 +56,13 @@ export default function RootLayout({
 	return (
 		<html lang="en">
 			<body
-				className={`${geistSans.variable} ${oswald.variable} ${robotoMono.className} ${geistMono.variable} antialiased`}
+				className={` ${aptos.className} ${oswald.variable}  antialiased bg-gray-50 brightness-95`}
 			>
+				<MobileNav />
+
 				<NavBar />
 				{children}
+				<Footer />
 			</body>
 		</html>
 	);

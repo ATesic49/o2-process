@@ -5,7 +5,11 @@ import NavMeni from "./NavMeni";
 import { listaMenija } from "./listeMenija";
 import { usePathname } from "next/navigation";
 import { useHeroThreshold } from "./useHeroTreshold";
+import o from "@/public/imgs/O.svg";
+import dva from "@/public/imgs/2.svg";
 import MobileNav from "./MobileNav";
+import Image from "next/image";
+import processS from "@/public/imgs/process-solutions.svg";
 const list = [
 	"proizvodi",
 	"rešenja",
@@ -79,7 +83,7 @@ const NavBar = () => {
 	return (
 		<div
 			id="navbar"
-			className={`flex overflow- gap-8 justify-end item-center  text-blue-950 sticky  top-0 py-8 ${otvoren ? "bg-blue-100" : "bg-blue-50"} duration-100 px-8 z-40 shadow`}
+			className={`lg:flex overflow- gap-8 justify-end item-center  text-blue-950 sticky  top-0 hidden py-8 ${otvoren ? "bg-blue-100" : "bg-blue-50"} duration-100 px-8 z-40 shadow `}
 		>
 			<NavMeni
 				ime={nasaLista[birac]}
@@ -88,23 +92,55 @@ const NavBar = () => {
 				otvoren={otvoren}
 				setOtvoren={setOtvoren}
 			></NavMeni>
-			{/* <MobileNav /> */}
 			<>
 				<Link
 					href={"/"}
-					className={`text-9xl absolute font-bold  left-8 font-logo ${otvoren || isPastHero ? "scale-50 bottom-1/2 translate-y-1/2" : "scale-100 bottom-2 translate-y-1/2 "} duration-200`}
+					className={`text-9xl absolute font-bold  left-8 font-logo gap-1 ${otvoren || isPastHero ? "scale-50 bottom-1/2 translate-y-1/2" : "scale-100 bottom-0 translate-y-1/2 "} duration-200  flex items-end `}
 				>
-					O<span className="text-6xl absolute -bottom-2">2</span>
+					<Image
+						src={o}
+						alt="O"
+						width={50.02}
+						height={126.22}
+						className="w-[50.02px] h-[126.22px] inline "
+					/>
+
+					<Image
+						src={dva}
+						alt="O"
+						width={20.84}
+						height={40}
+						className={`w-[20.84px] h-[40px] inline-block py-[13px] box-content ${otvoren || isPastHero ? " scale-150 pl-1" : ""}`}
+					/>
 				</Link>
+				<Image
+					className=" left-28 top-3 opacity-80 absolute"
+					src={processS}
+					alt="process Solutions"
+				/>
 				<div
-					className={` overflow-hidden translate-y-full left-0 w-full h-32 absolute bottom-0 ${isPastHero && "fixed"}`}
+					className={` overflow-hidden translate-y-full left-0  h-32 absolute bottom-0 ${isPastHero && "absolute"} w-max`}
 				>
 					<div
-						className={`z-0 ${otvoren || isPastHero ? "opacity-0" : "opacity-100"} duration-50  text-blue-50 text-9xl absolute font-bold bottom-2 -translate-y-1/2 left-8 font-logo drop-shadow-lg`}
+						className={`z-0 ${otvoren || isPastHero ? "opacity-0" : "opacity-100"} duration-50  text-blue-50 text-9xl absolute font-bold bottom-0.5 -translate-y-1/2 left-8 font-logo drop-shadow-lg  flex items-end gap-1 hidden`}
 					>
-						<Link href={"/"}>
+						<Image
+							src={o}
+							alt="O"
+							width={50.02}
+							height={126.22}
+							className={` z-20 w-[50.02px] h-[126.22px] brightness-0 invert-90  duration-200 ${otvoren || isPastHero ? "scale-50 -translate-y-12" : ""} `}
+						/>
+						<Image
+							src={dva}
+							alt="O"
+							width={20.84}
+							height={40}
+							className={`w-[20.84px] h-[40px] inline-block py-[13px] box-content invert-90 brightness-0`}
+						/>
+						{/* <Link href={"/"}>
 							O <span className="text-6xl absolute -bottom-2">2</span>
-						</Link>
+						</Link> */}
 					</div>
 				</div>
 			</>
@@ -114,7 +150,7 @@ const NavBar = () => {
 					return (
 						<Link
 							key={li}
-							className="capitalize text-sm flex gap-1  font-semibold text-blue-950 items-center-safe "
+							className="capitalize text- flex gap-1 w-max font-semibold text-blue-950 items-center-safe "
 							href={`/${handleSlug(li.replaceAll(" ", "-"))}`}
 						>
 							{li}
@@ -154,7 +190,7 @@ const NavBar = () => {
 				return (
 					<Link
 						key={li}
-						className="capitalize text-sm font-semibold text-blue-950"
+						className="capitalize text font-semibold text-blue-950 w-max"
 						href={`/${li.replaceAll(" ", "-")}`}
 					>
 						{li}
