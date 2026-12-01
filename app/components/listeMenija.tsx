@@ -49,38 +49,125 @@ export const listaMenija = [
     },
 
     {
-      ime: "Merenje Nivoa",
+      ime: "Upravljačko-nadzorni sistemi",
 
       desno: (
         <div className="flex flex-col gap-4 ">
           <h3 className="text-[#555759]0 text-xl font-semibold">
-            Merenje Nivoa
+            Procesna merna oprema
           </h3>
 
           <p className="text-[#555759] text-sm">
-            Merenje nivoa je ključno za efikasno upravljanje industrijskim
-            procesima i obezbeđivanje optimalnih uslova za proizvodnju,
-            distribuciju i skladištenje.
+            Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
+            pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
+            klijenata.
           </p>
 
           <p className="-mt-4 text-[#555759] text-sm">
-            Naši sistemi za merenje nivoa omogućavaju precizno praćenje nivoa
-            tečnosti, čvrstih materijala i drugih supstanci, što je od
-            suštinskog značaja za očuvanje sigurnosti, efikasnosti i kvaliteta
-            proizvodnje
+            Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
+            omogućavamo postizanje vrhunskih rezultata i očuvanje životne
+            sredine.
           </p>
+
+          <Link
+            className="text-sm text-[#353638] underline-2"
+            href={"/proizvodi/industrijski-meraci-protoka"}
+          >
+            Industrijski meraci protoka
+          </Link>
+
+          <Link
+            className="text-sm text-[#353638] underline-2"
+            href={"/proizvodi/merenje-protoka"}
+          >
+            Merenje protoka na delimično ispunjenim cevima i kanalima
+          </Link>
         </div>
       ),
     },
 
     {
-      ime: "Data Logeri i RTU",
+      ime: "PLC-RTU",
 
       desno: (
         <div className="flex flex-col gap-4 ">
           <h3 className="text-[#555759]0 text-xl font-semibold">
-            Data Logeri i RTU
+            Procesna merna oprema
           </h3>
+
+          <p className="text-[#555759] text-sm">
+            Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
+            pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
+            klijenata.
+          </p>
+
+          <p className="-mt-4 text-[#555759] text-sm">
+            Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
+            omogućavamo postizanje vrhunskih rezultata i očuvanje životne
+            sredine.
+          </p>
+
+          <Link
+            className="text-sm text-[#353638] underline-2"
+            href={"/proizvodi/industrijski-meraci-protoka"}
+          >
+            Industrijski meraci protoka
+          </Link>
+
+          <Link
+            className="text-sm text-[#353638] underline-2"
+            href={"/proizvodi/merenje-protoka"}
+          >
+            Merenje protoka na delimično ispunjenim cevima i kanalima
+          </Link>
+        </div>
+      ),
+    },
+
+    {
+      ime: "Upravljački elektro-ormani",
+
+      desno: (
+        <div className="flex flex-col gap-4 ">
+          <h3 className="text-[#555759]0 text-xl font-semibold">
+            Procesna merna oprema
+          </h3>
+
+          <p className="text-[#555759] text-sm">
+            Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
+            pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
+            klijenata.
+          </p>
+
+          <p className="-mt-4 text-[#555759] text-sm">
+            Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
+            omogućavamo postizanje vrhunskih rezultata i očuvanje životne
+            sredine.
+          </p>
+
+          <Link
+            className="text-sm text-[#353638] underline-2"
+            href={"/proizvodi/industrijski-meraci-protoka"}
+          >
+            Industrijski meraci protoka
+          </Link>
+
+          <Link
+            className="text-sm text-[#353638] underline-2"
+            href={"/proizvodi/merenje-protoka"}
+          >
+            Merenje protoka na delimično ispunjenim cevima i kanalima
+          </Link>
+        </div>
+      ),
+    },
+
+    {
+      ime: "Data Logeri",
+
+      desno: (
+        <div className="flex flex-col gap-4 ">
+          <h3 className="text-[#555759]0 text-xl font-semibold">Data Logeri</h3>
 
           <p className="text-[#555759] text-sm">
             Uređaji za automatsko sakupljanje brojnih podatka o vrednostima
@@ -105,12 +192,12 @@ export const listaMenija = [
     },
 
     {
-      ime: "Displeji i Flow Kompjuteri",
+      ime: "Kontroleri Displeji i Flow Kompjuteri",
 
       desno: (
         <div className="flex flex-col gap-4 ">
           <h3 className="text-[#555759]0 text-xl font-semibold">
-            Displeji i Flow Kompjuteri
+            Kontroleri Displeji i Flow Kompjuteri
           </h3>
 
           <p className="text-[#555759] text-sm">Fali tekst.</p>
@@ -708,9 +795,7 @@ export const listaMenija = [
 
       desno: (
         <div className="flex flex-col gap-4 ">
-          <h3 className="text-[#555759]0 text-xl font-semibold">
-            Data Logeri i RTU
-          </h3>
+          <h3 className="text-[#555759]0 text-xl font-semibold">Data Logeri</h3>
 
           <p className="text-[#555759] text-sm">
             Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
@@ -940,9 +1025,7 @@ export const listaMenija = [
 
       desno: (
         <div className="flex flex-col gap-4 ">
-          <h3 className="text-[#555759]0 text-xl font-semibold">
-            Data Logeri i RTU
-          </h3>
+          <h3 className="text-[#555759]0 text-xl font-semibold">Data Logeri</h3>
 
           <p className="text-[#555759] text-sm">
             Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava

@@ -22,7 +22,7 @@ const linkoviResenja = [
   },
   {
     naziv: "Profilisana merna suženja prilagođena zahtevu klijenata",
-    href: "/resenja/proizvodnja-profilisanih-mernih-suzenja-po-meri/",
+    href: "/resenja/profilisana-merna-suzenja-prilagodjena-zahtevu-klijenata/",
   },
   {
     naziv: "Kompaktne crpne stanice po meri",

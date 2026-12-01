@@ -59,9 +59,9 @@ export default function MobileNav() {
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-blue-50 text-blue-600 lg:hidden">
+    <header className="sticky top-0 z-50 bg-gray-700 text-white lg:hidden">
       {/* GORNJI NAVBAR */}
-      <div className="relative z-20 flex h-16 items-center justify-between border-b border-blue-950/10 px-6">
+      <div className="relative z-20 flex h-16 items-center justify-between border-b border-white/10 px-6">
         <Link
           href={"/"}
           className={`text-9xl  font-bold  left-8 font-logo gap-1  duration-200  flex items-end py-6 `}
@@ -93,17 +93,17 @@ export default function MobileNav() {
           className="relative flex h-10 w-10 items-center justify-center"
         >
           <span
-            className={`absolute h-0.5 w-7 bg-blue-600 transition-all duration-300 ${
+            className={`absolute h-0.5 w-7 bg-white transition-all duration-300 ${
               otvoren ? "rotate-45" : "-translate-y-2"
             }`}
           />
           <span
-            className={`absolute h-0.5 w-7 bg-blue-600 transition-opacity duration-200 ${
+            className={`absolute h-0.5 w-7 bg-white transition-opacity duration-200 ${
               otvoren ? "opacity-0" : "opacity-100"
             }`}
           />
           <span
-            className={`absolute h-0.5 w-7 bg-blue-600 transition-all duration-300 ${
+            className={`absolute h-0.5 w-7 bg-white transition-all duration-300 ${
               otvoren ? "-rotate-45" : "translate-y-2"
             }`}
           />
@@ -119,7 +119,7 @@ export default function MobileNav() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -15 }}
             transition={{ duration: 0.22 }}
-            className="fixed inset-x-0 top-16 bottom-0 z-10 overflow-y-auto overscroll-contain bg-blue-50"
+            className="fixed inset-x-0 top-16 bottom-0 z-10 overflow-y-auto overscroll-contain bg-gray-200 text-gray-900"
           >
             <div className="flex min-h-full flex-col px-6 py-8">
               <AnimatePresence mode="wait" initial={false}>
@@ -133,7 +133,7 @@ export default function MobileNav() {
                     transition={{ duration: 0.18 }}
                     className="flex flex-col"
                   >
-                    <p className="mb-6 text-xs font-semibold uppercase tracking-[0.2em] text-blue-950/40">
+                    <p className="mb-6 text-xs font-semibold uppercase tracking-[0.2em] text-gray-600">
                       Navigacija
                     </p>
 
@@ -142,7 +142,7 @@ export default function MobileNav() {
                       const imaPodmeni = index !== -1;
 
                       return (
-                        <div key={link} className="border-b border-blue-950/10">
+                        <div key={link} className="border-b border-gray-300">
                           <div className="flex items-center justify-between gap-3">
                             <Link
                               href={`/${link.replaceAll(" ", "-")}`}
@@ -157,7 +157,7 @@ export default function MobileNav() {
                                 type="button"
                                 onClick={() => setAktivna(index)}
                                 aria-label={`Otvori podmeni: ${link}`}
-                                className="flex h-12 w-12 items-center justify-center text-2xl"
+                                className="flex h-12 w-12 items-center justify-center text-2xl text-blue-700"
                               >
                                 <span aria-hidden="true">→</span>
                               </button>
@@ -180,7 +180,7 @@ export default function MobileNav() {
                     <button
                       type="button"
                       onClick={() => setAktivna(null)}
-                      className="mb-8 flex items-center gap-3 text-sm font-semibold"
+                      className="mb-8 flex items-center gap-3 text-sm font-semibold text-blue-700"
                     >
                       <span aria-hidden="true" className="text-xl">
                         ←
@@ -191,7 +191,7 @@ export default function MobileNav() {
                     <Link
                       href={`/${kategorije[aktivna].replaceAll(" ", "-")}`}
                       onClick={zatvori}
-                      className="mb-6 text-3xl font-bold capitalize"
+                      className="mb-6 text-3xl font-bold capitalize text-gray-900"
                     >
                       {kategorije[aktivna]}
                     </Link>
@@ -204,7 +204,7 @@ export default function MobileNav() {
                             .replaceAll(" ", "-")
                             .toLowerCase()}`}
                           onClick={zatvori}
-                          className="border-b border-blue-950/10 py-4 text-lg font-medium text-blue-950/80"
+                          className="border-b border-gray-300 py-4 text-lg font-medium text-gray-700"
                         >
                           {item.ime}
                         </Link>
@@ -216,9 +216,11 @@ export default function MobileNav() {
 
               {/* FOOTER */}
               <div className="mt-auto pt-12">
-                <div className="border-t border-blue-950/20 pt-6">
-                  <p className="font-logo text-3xl font-bold">O2</p>
-                  <p className="mt-2 text-xs tracking-widest text-blue-950/50">
+                <div className="border-t border-gray-300 pt-6">
+                  <p className="font-logo text-3xl font-bold text-gray-900">
+                    O2
+                  </p>
+                  <p className="mt-2 text-xs tracking-widest text-gray-600">
                     PROCESS SOLUTIONS
                   </p>
                 </div>

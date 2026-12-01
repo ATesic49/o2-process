@@ -52,7 +52,7 @@ export default function NavPreview({ birac }: { birac: number }) {
   return (
     <div className=" max-h-full flex-col justify-center gap-6 px-8 py-8 col-span-3  grid grid-cols-2 overflow-hidden">
       <div>
-        <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-green-700">
+        <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-blue-700">
           O2 Process Solutions
         </p>
 
@@ -63,7 +63,7 @@ export default function NavPreview({ birac }: { birac: number }) {
         </p>
         <Link
           href={sekcija.href}
-          className="group inline-flex w-fit items-center gap-3 bg-green  py-3 text-sm font-semibold mt-28 transition hover:brightness-110"
+          className="group inline-flex w-fit items-center gap-3  py-3 text-sm font-semibold mt-28 transition hover:brightness-110"
         >
           Pogledaj {sekcija.naslov.toLowerCase()}
           <ArrowUpRight

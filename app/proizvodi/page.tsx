@@ -20,17 +20,17 @@ const proizvodi = [
   },
   {
     broj: "03",
-    naziv: "Data logeri i RTU",
+    naziv: "Data logeri",
     opis: "Uređaji za prikupljanje, beleženje i prenos podataka sa mernih sistema.",
     slika: slika,
-    href: "/proizvodi/data-logeri-i-rtu",
+    href: "/proizvodi/data-logeri",
   },
   {
     broj: "04",
-    naziv: "Displeji i Flow kompjuteri",
+    naziv: "Kontroleri Displeji i Flow kompjuteri",
     opis: "Uređaji za prikaz, obradu i praćenje mernih podataka u procesnim sistemima.",
     slika: slika,
-    href: "/proizvodi/displeji-i-flow-kompjuteri",
+    href: "/proizvodi/kontroleri-displeji-i-flow-kompjuteri",
   },
   {
     broj: "05",

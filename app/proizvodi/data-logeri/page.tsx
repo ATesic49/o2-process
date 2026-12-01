@@ -96,8 +96,8 @@ export default function DataLogeriPage() {
           <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
             <div>
               <h1 className="text-5xl font-semibold tracking-tight md:text-6xl lg:text-7xl">
-                Data logeri
-                <span className="block text-blue-700">i RTU</span>
+                Data
+                <span className=" p-2 text-blue-700">logeri</span>
               </h1>
 
               <p className="mt-8 text-lg leading-8 text-gray-700">
