@@ -9,7 +9,6 @@ import {
   Wrench,
   GraduationCap,
   ArrowUpRight,
-  Check,
 } from "lucide-react";
 
 const funkcije = [
@@ -73,103 +72,88 @@ const usluge = [
 
 export default function ScadaPage() {
   return (
-    <main className="relative min-h-screen overflow-hidden bg-blue text-blue-950">
-      {/* DEKORATIVNI KRUGOVI */}
-      <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full border border-green-700/15" />
-      <div className="pointer-events-none absolute -right-20 -top-20 h-[350px] w-[350px] rounded-full border border-green-700/15" />
-
-      <div className="relative z-10 mx-auto max-w-6xl px-5 py-10 md:px-10">
-        {/* BREADCRUMB */}
-        <nav className="mb-7 flex items-center gap-2 text-xs text-blue-950/50">
-          <Link href="/resenja" className="hover:text-green-700">
-            Rešenja
-          </Link>
-          <span>/</span>
-          <span className="text-green-700">SCADA</span>
-        </nav>
-
-        {/* UVOD */}
-        <section className="mb-12">
-          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em] text-green-700">
-            O2 Process Solutions
-          </p>
-
-          <h1 className="text-4xl font-bold tracking-tight md:text-5xl">
-            SCADA <span className="text-green-700">sistemi</span>
+    <main className="min-h-screen bg-white text-gray-900">
+      {/* UVOD */}
+      <section className="px-6 py-28 md:px-12 md:py-36 lg:px-20">
+        <div className="mx-auto max-w-7xl">
+          <h1 className="mx-auto max-w-5xl text-center text-5xl font-semibold tracking-tight md:text-6xl lg:text-7xl">
+            SCADA <span className="text-blue-700">sistemi</span>
           </h1>
 
-          <p className="mt-5 max-w-4xl text-base leading-8 text-blue-950/75">
+          <p className="mx-auto mt-8 max-w-4xl text-center text-lg leading-8 text-gray-700">
             U kompaniji <strong>O2 PROCESS SOLUTIONS</strong>, ponosni smo na
             naša SCADA (Supervisory Control and Data Acquisition) rešenja koja
             omogućavaju superioran nadzor i kontrolu industrijskih procesa. Naša
             SCADA rešenja su dizajnirana da pružaju visoku efikasnost,
             pouzdanost i fleksibilnost u upravljanju složenim sistemima.
           </p>
-        </section>
+        </div>
+      </section>
 
-        {/* ŠTA SU SCADA SISTEMI */}
-        <section className="mb-12">
-          <div className="mb-6 border-b border-blue-950/15 pb-4">
-            <h2 className="text-2xl font-semibold md:text-3xl">
-              Šta su SCADA sistemi?
-            </h2>
+      {/* ŠTA SU SCADA SISTEMI */}
+      <section className="bg-blue-950 px-6 py-24 text-white md:px-12 lg:px-20">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="max-w-4xl text-3xl font-semibold tracking-tight md:text-5xl">
+            Šta su SCADA sistemi?
+          </h2>
 
-            <p className="mt-3 max-w-4xl leading-7 text-blue-950/70">
-              SCADA sistemi su ključni za nadzor i upravljanje industrijskim
-              procesima. Omogućavaju prikupljanje, obradu i analizu podataka u
-              realnom vremenu, čime se olakšava donošenje informisanih odluka i
-              optimizacija rada postrojenja.
-            </p>
-          </div>
+          <p className="mt-6 max-w-4xl leading-8 text-blue-100/80">
+            SCADA sistemi su ključni za nadzor i upravljanje industrijskim
+            procesima. Omogućavaju prikupljanje, obradu i analizu podataka u
+            realnom vremenu, čime se olakšava donošenje informisanih odluka i
+            optimizacija rada postrojenja.
+          </p>
 
-          <div className="grid gap-4 md:grid-cols-3">
+          <div className="mt-14 grid gap-px bg-white/15 md:grid-cols-3">
             {funkcije.map((funkcija) => {
               const Icon = funkcija.icon;
 
               return (
-                <div
-                  key={funkcija.naslov}
-                  className="border border-blue-950/10 bg-white p-5"
-                >
+                <div key={funkcija.naslov} className="bg-blue-950 p-8">
                   <Icon
-                    size={25}
-                    strokeWidth={1.6}
-                    className="mb-4 text-green-700"
+                    size={30}
+                    strokeWidth={1.5}
+                    className="mb-7 text-blue-300"
                   />
 
-                  <h3 className="text-lg font-semibold">{funkcija.naslov}</h3>
+                  <h3 className="text-xl font-semibold">{funkcija.naslov}</h3>
 
-                  <p className="mt-2 text-sm leading-6 text-blue-950/65">
+                  <p className="mt-3 leading-7 text-blue-100/75">
                     {funkcija.opis}
                   </p>
                 </div>
               );
             })}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* PREDNOSTI */}
-        <section className="mb-12">
-          <div className="mb-6 border-b border-blue-950/15 pb-4">
-            <h2 className="text-2xl font-semibold md:text-3xl">
-              Prednosti naših SCADA rešenja
-            </h2>
-          </div>
+      {/* PREDNOSTI */}
+      <section className="bg-blue-50 px-6 py-24 md:px-12 lg:px-20">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">
+            Prednosti naših SCADA rešenja
+          </h2>
 
-          <div className="grid gap-x-10 gap-y-6 md:grid-cols-2">
+          <div className="mt-14 grid gap-10 md:grid-cols-2">
             {prednosti.map((prednost) => {
               const Icon = prednost.icon;
 
               return (
-                <div key={prednost.naslov} className="flex items-start gap-4">
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-green/10">
-                    <Icon size={22} className="text-green-700" />
-                  </div>
+                <div
+                  key={prednost.naslov}
+                  className="flex items-start gap-5 border-t-2 border-blue-700 pt-7"
+                >
+                  <Icon
+                    size={30}
+                    strokeWidth={1.5}
+                    className="shrink-0 text-blue-700"
+                  />
 
                   <div>
-                    <h3 className="font-semibold">{prednost.naslov}</h3>
+                    <h3 className="text-xl font-semibold">{prednost.naslov}</h3>
 
-                    <p className="mt-1 text-sm leading-6 text-blue-950/65">
+                    <p className="mt-3 leading-7 text-gray-700">
                       {prednost.opis}
                     </p>
                   </div>
@@ -177,68 +161,68 @@ export default function ScadaPage() {
               );
             })}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* USLUGE */}
-        <section className="mb-12">
-          <div className="mb-6 border-b border-blue-950/15 pb-4">
-            <h2 className="text-2xl font-semibold md:text-3xl">Naše usluge</h2>
-          </div>
+      {/* USLUGE */}
+      <section className="bg-white px-6 py-24 md:px-12 lg:px-20">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">
+            Naše usluge
+          </h2>
 
-          <div className="grid gap-4 md:grid-cols-3">
-            {usluge.map((usluga, index) => {
+          <div className="mt-14 grid gap-8 md:grid-cols-3">
+            {usluge.map((usluga) => {
               const Icon = usluga.icon;
 
               return (
                 <div
                   key={usluga.naslov}
-                  className="group relative overflow-hidden border border-blue-950/10 bg-white p-5"
+                  className="border-t-2 border-blue-700 pt-7"
                 >
                   <Icon
-                    size={25}
-                    strokeWidth={1.6}
-                    className="mb-5 text-green-700"
+                    size={30}
+                    strokeWidth={1.5}
+                    className="mb-6 text-blue-700"
                   />
 
-                  <h3 className="text-lg font-semibold">{usluga.naslov}</h3>
+                  <h3 className="text-xl font-semibold">{usluga.naslov}</h3>
 
-                  <p className="mt-2 text-sm leading-6 text-blue-950/65">
-                    {usluga.opis}
-                  </p>
+                  <p className="mt-4 leading-8 text-gray-700">{usluga.opis}</p>
                 </div>
               );
             })}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* KONTAKT SEKCIJA */}
-        <section className="bg-green px-6 py-20 text-blue-950 md:px-12 lg:px-20">
-          <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 md:flex-row md:items-center">
-            <div>
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-950">
-                O2 Process Solutions
-              </span>
+      {/* KONTAKT SEKCIJA */}
+      <section className="bg-white px-6 py-20 text-gray-900 md:px-12 lg:px-20">
+        <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+          <div>
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-700">
+              O2 Process Solutions
+            </span>
 
-              <h2 className="mt-4 max-w-2xl text-3xl font-semibold tracking-tight md:text-4xl">
-                Potrebna vam je pomoć
-              </h2>
+            <h2 className="mt-4 max-w-2xl text-3xl font-semibold tracking-tight md:text-4xl">
+              Potrebna vam je pomoć
+            </h2>
 
-              <p className="mt-4 max-w-xl leading-relaxed text-blue-950">
-                Kontaktirajte nas za dodatne informacije o proizvodima i
-                dostupnim rešenjima.
-              </p>
-            </div>
-
-            <Link
-              href="/kontakt"
-              className="inline-flex shrink-0 items-center gap-5  px-7 py-4 font-semibold text-blue-950 transition-colors duration-300 hover:bg-blue-50"
-            >
-              Kontaktirajte nas
-              <ArrowUpRight size={20} />
-            </Link>
+            <p className="mt-4 max-w-xl leading-relaxed text-gray-600">
+              Kontaktirajte nas za dodatne informacije o proizvodima i dostupnim
+              rešenjima.
+            </p>
           </div>
-        </section>
-      </div>
+
+          <Link
+            href="/kontakt"
+            className="inline-flex shrink-0 items-center gap-5 px-7 py-4 font-semibold text-blue-700 transition-colors duration-300 hover:bg-blue-50"
+          >
+            Kontaktirajte nas
+            <ArrowUpRight size={20} />
+          </Link>
+        </div>
+      </section>
     </main>
   );
 }

@@ -78,8 +78,9 @@ export default function ProizvodiPage() {
           </h1>
 
           <p className="mt-8 max-w-2xl text-base leading-relaxed text-blue-100/80 md:text-lg">
-            Istražite naš proizvodni program namenjen merenju, regulaciji i
-            unapređenju industrijskih i infrastrukturnih procesa.
+            Istražite naš proizvodni program koji obuhvata procesnu i merno
+            regulacionu opremu, upravljacke sisteme, kao i aplikacije za
+            unapredjenje i optimizaciju postrojenja.
           </p>
 
           <a
@@ -106,19 +107,19 @@ export default function ProizvodiPage() {
           </div>
 
           <div className="lg:col-span-8">
-            <p className="max-w-3xl text-lg leading-8 text-gray-700">
-              O2 Process Solutions predstavlja širok asortiman industrijske
-              opreme i tehnoloških rešenja namenjenih različitim procesnim
-              zahtevima. Naš proizvodni program obuhvata merne instrumente,
-              sisteme za prikupljanje podataka, pumpe, regulacione ventile i
-              opremu za upravljanje vodama.
+            <p className=" max-w-3xl text-lg leading-8 text-gray-700">
+              O2 Process Solutions nudi širok asortiman industrijske i merne
+              opreme, sisteme upravljanja namenjenih različitim procesnim
+              zahtevima. Naš program obuhvata opremu i softverske aplikacije
+              vrhunskog kvaliteta, svetski renoviranih kompanija.
             </p>
 
             <p className="mt-5 max-w-3xl text-base leading-8 text-gray-600">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit.
-              Perferendis eligendi voluptate saepe adipisci qui autem doloribus
-              molestias dolorum impedit aut esse tenetur nisi repellendus,
-              reiciendis voluptatibus vitae. Eos, nemo inventore!
+              O2 Process Solutions proizvodi specijalizovane proizvode
+              prilagodjene konkretnim aplikacijama klijenata kao što su
+              kompaktne crpne stanice, sistemi za merenje protoka na otvorenim
+              kanalima, delimično ispunjenim cevima i rečnim tokovima, kao i
+              merno regulacione skidove za industrijske aplikacije.
             </p>
           </div>
         </div>
