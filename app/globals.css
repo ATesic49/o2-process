@@ -6,45 +6,39 @@
 }
 
 @theme inline {
-  /* Blue */
-  --font-sans: var(--font-aptos), Arial, sans-serif;
-  --color-blue-50: #e6f5f9;
-  --color-blue-100: #ccebf3;
-  --color-blue-200: #99d7e7;
-  --color-blue-300: #66c3db;
-  --color-blue-400: #33a6c6;
-  --color-blue-500: #0089b1;
-  --color-blue-600: #007a9f;
-  --color-blue-700: #006c8c;
-  --color-blue-800: #005b76;
-  --color-blue-900: #004d64;
-  --color-blue-950: #003e50;
+  /* SIVE - OSNOVNI IDENTITET */
+  --color-gray-50: #f7f8f9;
+  --color-gray-100: #f0f2f3;
+  --color-gray-200: #e8e9ea;
+  --color-gray-300: #cfd3d6;
+  --color-gray-500: #858a8e;
+  --color-gray-600: #62666a;
+  --color-gray-700: #555759;
+  --color-gray-800: #424548;
+  --color-gray-900: #353638;
 
-  /* Green */
-  --color-green-50: #f2fbea;
-  --color-green-100: #e3f6d3;
-  --color-green-200: #c5eda6;
-  --color-green-300: #a2df68;
-  --color-green-400: #85cf43;
-  --color-green-500: #69b82d;
-  --color-green-600: #529d24;
-  --color-green-700: #3e801c;
-  --color-green-800: #306219;
-  --color-green-900: #234817;
-  --color-green-950: #12290b;
+  /* PLAVE - AKCENTI I SEKCIJE */
+  --color-blue-50: #f1f6f8;
+  --color-blue-100: #e5eff3;
+  --color-blue-200: #dce5e9;
+  --color-blue-300: #b8d1de;
+  --color-blue-500: #579ab5;
+  --color-blue-700: #168baa;
+  --color-blue-950: #203f52;
 
-  /* Gray */
-  --color-gray-50: #fafafa;
-  --color-gray-100: #f4f4f4;
-  --color-gray-200: #e5e5e5;
-  --color-gray-300: #d1d1d1;
-  --color-gray-400: #bcbcbc;
-  --color-gray-500: #a4a3a3;
-  --color-gray-600: #777777;
-  --color-gray-700: #555555;
-  --color-gray-800: #383838;
-  --color-gray-900: #202020;
-  --color-gray-950: #101010;
+  /* ZELENE - OPCIONI AKCENTI */
+  --color-green-300: #c8ddb8;
+  --color-green-600: #79ad68;
+  --color-green-700: #568b49;
+
+  /* POSTOJEĆA KLASA */
+  --color-green: #79ad68;
+
+  /* SEMANTIČKE BOJE */
+  --color-primary: #555759;
+  --color-accent: #168baa;
+  --color-surface: #f7f8f9;
+  --color-ink: #353638;
 
   --color-background: var(--background);
   --color-foreground: var(--foreground);

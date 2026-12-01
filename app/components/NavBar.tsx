@@ -14,7 +14,7 @@ const list = [
   "proizvodi",
   "rešenja",
   "servis",
-  "inžinjering",
+  "inženjering",
   "partneri",
   "industrije",
   "o nama",
@@ -83,8 +83,10 @@ const NavBar = () => {
   return (
     <div
       id="navbar"
-      className={`lg:flex overflow- gap-8 justify-end item-center  text-blue-950 sticky  top-0 hidden py-8 ${otvoren ? "bg-blue-100" : "bg-blue-50"} duration-100 px-8 z-40 shadow `}
+      className="lg:flex gap-8 justify-end items-center text-white sticky top-0 hidden py-8 bg-[#555759] duration-100 px-8 z-40 shadow"
     >
+      {/* LEVI BELI DEO NAVBARA */}
+      <div className="absolute left-0 top-0 h-full w-[345px] bg-white bg-white [clip-path:polygon(0_0,100%_0,90%_100%,0_100%)]" />
       <NavMeni
         ime={nasaLista[birac]}
         birac={birac}
@@ -114,7 +116,7 @@ const NavBar = () => {
           />
         </Link>
         <Image
-          className=" left-28 top-3 opacity-80 absolute"
+          className=" left-28 top-3 opacity-80 absolute "
           src={processS}
           alt="process Solutions"
         />
@@ -150,7 +152,7 @@ const NavBar = () => {
           return (
             <Link
               key={li}
-              className="capitalize text- flex gap-1 w-max font-semibold text-blue-950 items-center-safe "
+              className="capitalize text- flex gap-1 w-max font-semibold text-white items-center-safe "
               href={`/${handleSlug(li.replaceAll(" ", "-"))}`}
             >
               {li}
@@ -190,7 +192,7 @@ const NavBar = () => {
         return (
           <Link
             key={li}
-            className="capitalize text font-semibold text-blue-950 w-max"
+            className="capitalize text font-semibold text-white w-max"
             href={`/${li.replaceAll(" ", "-")}`}
           >
             {li}

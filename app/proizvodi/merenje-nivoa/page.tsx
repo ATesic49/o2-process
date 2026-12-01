@@ -44,39 +44,26 @@ const oblasti = [
 
 export default function MerenjeNivoaPage() {
   return (
-    <main className="min-h-screen bg-white text-blue-950">
+    <main className="min-h-screen bg-white text-gray-900">
       {/* UVOD */}
       <section className="px-6 pb-16 pt-16 md:px-12 lg:px-12">
         <div className="mx-auto max-w-7xl">
-          <nav className="mb-12 flex flex-wrap items-center gap-2 text-sm text-blue-950/50">
-            <Link href="/proizvodi" className="hover:text-green-700">
-              Proizvodi
-            </Link>
-            <span>/</span>
-            <span className="text-green-700">Merenje nivoa</span>
-          </nav>
-
           <div className="grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
             <div>
-              <div className="mb-6 flex items-center gap-3">
-                <span className="h-px w-10 bg-green-600" />
-                <span className="text-xs font-semibold uppercase tracking-[0.2em] text-green-700">
-                  Procesna merna oprema
-                </span>
-              </div>
+              <div className="mb-6 flex items-center gap-3"></div>
 
               <h1 className="text-5xl font-semibold tracking-tight md:text-6xl lg:text-7xl">
                 Merenje
-                <span className="block text-green-700">nivoa</span>
+                <span className="block text-blue-700">nivoa</span>
               </h1>
 
-              <p className="mt-8 text-lg leading-8 text-blue-950/75">
+              <p className="mt-8 text-lg leading-8 text-gray-700">
                 Merenje nivoa je ključno za efikasno upravljanje industrijskim
                 procesima i obezbeđivanje optimalnih uslova za proizvodnju,
                 distribuciju i skladištenje.
               </p>
 
-              <p className="mt-5 leading-8 text-blue-950/65">
+              <p className="mt-5 leading-8 text-gray-600">
                 Naši sistemi za merenje nivoa omogućavaju precizno praćenje
                 nivoa tečnosti, čvrstih materijala i drugih supstanci, što je od
                 suštinskog značaja za očuvanje sigurnosti, efikasnosti i
@@ -85,7 +72,7 @@ export default function MerenjeNivoaPage() {
 
               <Link
                 href="#prednosti"
-                className="mt-10 inline-flex items-center gap-4 bg-green px-7 py-4 font-semibold text-blue-950 transition hover:brightness-110"
+                className="mt-10 inline-flex items-center gap-4 bg-blue-700 px-7 py-4 font-semibold text-white transition hover:brightness-110"
               >
                 Saznajte više
                 <ArrowUpRight size={19} />
@@ -113,7 +100,7 @@ export default function MerenjeNivoaPage() {
         className="scroll-mt-28 bg-blue-950 px-6 py-24 text-white md:px-12 lg:px-20"
       >
         <div className="mx-auto max-w-7xl">
-          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-green-300">
+          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-300">
             Funkcionalne karakteristike
           </span>
 
@@ -121,7 +108,7 @@ export default function MerenjeNivoaPage() {
             Prednosti sistema za merenje nivoa.
           </h2>
 
-          <p className="mt-6 max-w-3xl leading-8 text-blue-100/75">
+          <p className="mt-6 max-w-3xl leading-8 text-blue-100/80">
             Precizna merenja, pouzdan nadzor i efikasno upravljanje procesima
             predstavljaju osnovu savremenih industrijskih sistema.
           </p>
@@ -135,12 +122,12 @@ export default function MerenjeNivoaPage() {
                   <Icon
                     size={30}
                     strokeWidth={1.5}
-                    className="mb-7 text-green-300"
+                    className="mb-7 text-blue-300"
                   />
 
                   <h3 className="text-xl font-semibold">{item.naziv}</h3>
 
-                  <p className="mt-3 leading-7 text-blue-100/65">{item.opis}</p>
+                  <p className="mt-3 leading-7 text-blue-100/75">{item.opis}</p>
                 </div>
               );
             })}
@@ -152,7 +139,7 @@ export default function MerenjeNivoaPage() {
       <section className="bg-blue-50 px-6 py-24 md:px-12 lg:px-20">
         <div className="mx-auto grid max-w-7xl gap-14 lg:grid-cols-2 lg:gap-20">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-widest text-green-700">
+            <span className="text-xs font-semibold uppercase tracking-widest text-blue-700">
               Industrijska primena
             </span>
 
@@ -160,25 +147,25 @@ export default function MerenjeNivoaPage() {
               Rešenja za različite industrijske procese.
             </h2>
 
-            <p className="mt-7 leading-8 text-blue-950/70">
+            <p className="mt-7 leading-8 text-gray-700">
               Sistemi za merenje nivoa koriste se u različitim industrijskim
               okruženjima, od proizvodnih i distributivnih sistema do
               skladištenja materijala.
             </p>
 
-            <p className="mt-5 leading-8 text-blue-950/70">
+            <p className="mt-5 leading-8 text-gray-700">
               Pouzdano praćenje nivoa omogućava bolju kontrolu procesa,
               povećanje sigurnosti i efikasnije korišćenje raspoloživih resursa.
             </p>
           </div>
 
-          <div className="border-t-2 border-green-600">
+          <div className="border-t-2 border-blue-700">
             {oblasti.map((oblast) => (
               <div
                 key={oblast}
-                className="flex items-center gap-5 border-b border-blue-950/10 py-5"
+                className="flex items-center gap-5 border-b border-gray-300 py-5"
               >
-                <Check size={19} className="shrink-0 text-green-700" />
+                <Check size={19} className="shrink-0 text-blue-700" />
 
                 <p className="flex-1 font-medium">{oblast}</p>
               </div>
@@ -188,10 +175,10 @@ export default function MerenjeNivoaPage() {
       </section>
 
       {/* KONTAKT SEKCIJA */}
-      <section className="bg-green px-6 py-20 text-blue-950 md:px-12 lg:px-20">
+      <section className="bg-white px-6 py-20 text-gray-900 md:px-12 lg:px-20">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 md:flex-row md:items-center">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-950">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-700">
               O2 Process Solutions
             </span>
 
@@ -199,7 +186,7 @@ export default function MerenjeNivoaPage() {
               Potrebna vam je pomoć
             </h2>
 
-            <p className="mt-4 max-w-xl leading-relaxed text-blue-950">
+            <p className="mt-4 max-w-xl leading-relaxed text-gray-600">
               Kontaktirajte nas za dodatne informacije o proizvodima i dostupnim
               rešenjima.
             </p>
@@ -207,7 +194,7 @@ export default function MerenjeNivoaPage() {
 
           <Link
             href="/kontakt"
-            className="inline-flex shrink-0 items-center gap-5 px-7 py-4 font-semibold text-blue-950 transition-colors duration-300 hover:bg-blue-50"
+            className="inline-flex shrink-0 items-center gap-5 px-7 py-4 font-semibold text-blue-700 transition-colors duration-300 hover:bg-blue-50"
           >
             Kontaktirajte nas
             <ArrowUpRight size={20} />

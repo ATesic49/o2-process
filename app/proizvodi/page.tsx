@@ -9,23 +9,20 @@ const proizvodi = [
     naziv: "Procesna merna oprema",
     opis: "Instrumentacija i merna oprema za pouzdano praćenje i kontrolu industrijskih procesa.",
     slika: slika,
-
     href: "/proizvodi/procesna-merna-oprema",
   },
   {
     broj: "02",
-    naziv: "Merenje protoka u delimično ispunjenim cevima i kanalima",
+    naziv: "Merenje nivoa",
     opis: "Specijalizovana rešenja za merenje protoka u delimično ispunjenim cevima i otvorenim kanalima.",
     slika: slika,
-
-    href: "/proizvodi/merenje-protoka-na-delimicno-ispunjenim-cevima-i-otvorenim-kanalima",
+    href: "/proizvodi/merenje-nivoa",
   },
   {
     broj: "03",
     naziv: "Data logeri i RTU",
     opis: "Uređaji za prikupljanje, beleženje i prenos podataka sa mernih sistema.",
     slika: slika,
-
     href: "/proizvodi/data-logeri-i-rtu",
   },
   {
@@ -33,7 +30,6 @@ const proizvodi = [
     naziv: "Displeji i Flow kompjuteri",
     opis: "Uređaji za prikaz, obradu i praćenje mernih podataka u procesnim sistemima.",
     slika: slika,
-
     href: "/proizvodi/displeji-i-flow-kompjuteri",
   },
   {
@@ -41,7 +37,6 @@ const proizvodi = [
     naziv: "Pumpe",
     opis: "Pumpna oprema za različite zahteve u industrijskim i infrastrukturnim sistemima.",
     slika: slika,
-
     href: "/proizvodi/pumpe",
   },
   {
@@ -49,7 +44,6 @@ const proizvodi = [
     naziv: "Regulacioni ventili",
     opis: "Oprema za preciznu regulaciju protoka, pritiska i drugih procesnih parametara.",
     slika: slika,
-
     href: "/proizvodi/regulacioni-ventili",
   },
   {
@@ -57,7 +51,6 @@ const proizvodi = [
     naziv: "Oprema za tretman otpadnih voda i viška mulja",
     opis: "Tehnološka oprema namenjena procesima prečišćavanja otpadnih voda i obrade mulja.",
     slika: slika,
-
     href: "/proizvodi/oprema-za-tretman-otpadnih-voda-i-mulja",
   },
   {
@@ -65,14 +58,13 @@ const proizvodi = [
     naziv: "Kompaktne crpne stanice",
     opis: "Kompaktna rešenja za prikupljanje i prepumpavanje otpadnih i drugih voda.",
     slika: slika,
-
     href: "/proizvodi/kompaktne-crpne-stanice",
   },
 ];
 
 export default function ProizvodiPage() {
   return (
-    <main className="min-h-screen bg-blue text-blue-950">
+    <main className="min-h-screen bg-blue-50 text-gray-900">
       {/* HERO */}
       <section className="relative overflow-hidden bg-blue-950 px-6 py-24 text-white md:px-12 md:py-32 lg:px-20">
         {/* Dekorativni element */}
@@ -80,16 +72,9 @@ export default function ProizvodiPage() {
         <div className="pointer-events-none absolute -right-20 -top-20 h-[400px] w-[400px] rounded-full border border-white/10" />
 
         <div className="relative mx-auto max-w-7xl">
-          <div className="mb-8 flex items-center gap-3">
-            <span className="h-px w-8 bg-green-400" />
-            <span className="text-xs font-semibold uppercase tracking-[0.25em] text-green-300">
-              O2 Process Solutions / Proizvodi
-            </span>
-          </div>
-
           <h1 className="max-w-4xl text-5xl font-semibold tracking-tight md:text-7xl">
             Oprema za potrebe
-            <span className="block text-green-300">savremene industrije.</span>
+            <span className="block text-blue-700">savremene industrije.</span>
           </h1>
 
           <p className="mt-8 max-w-2xl text-base leading-relaxed text-blue-100/80 md:text-lg">
@@ -99,7 +84,7 @@ export default function ProizvodiPage() {
 
           <a
             href="#kategorije"
-            className="mt-10 inline-flex items-center gap-5 bg-green px-7 py-4 font-semibold text-white transition-all duration-300 hover:gap-7 hover:brightness-110"
+            className="mt-10 inline-flex items-center gap-5 bg-blue-700 px-7 py-4 font-semibold text-white transition-all duration-300 hover:gap-7 hover:brightness-110"
           >
             Pregled proizvoda
             <ArrowRight size={19} />
@@ -108,10 +93,10 @@ export default function ProizvodiPage() {
       </section>
 
       {/* UVODNI PASUS */}
-      <section className="px-6 py-20 md:px-12 lg:px-20 relative">
+      <section className="relative px-6 py-20 md:px-12 lg:px-20">
         <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
-            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-green-700">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-700">
               Naš program
             </span>
 
@@ -121,7 +106,7 @@ export default function ProizvodiPage() {
           </div>
 
           <div className="lg:col-span-8">
-            <p className="max-w-3xl text-lg leading-8 text-blue-950/70">
+            <p className="max-w-3xl text-lg leading-8 text-gray-700">
               O2 Process Solutions predstavlja širok asortiman industrijske
               opreme i tehnoloških rešenja namenjenih različitim procesnim
               zahtevima. Naš proizvodni program obuhvata merne instrumente,
@@ -129,10 +114,11 @@ export default function ProizvodiPage() {
               opremu za upravljanje vodama.
             </p>
 
-            <p className="mt-5 max-w-3xl text-base leading-8 text-blue-950/60">
-              Ovde možete dodati dodatni pasus o kompaniji, partnerima,
-              proizvođačima koje zastupate, kvalitetu opreme i oblastima
-              primene.
+            <p className="mt-5 max-w-3xl text-base leading-8 text-gray-600">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Perferendis eligendi voluptate saepe adipisci qui autem doloribus
+              molestias dolorum impedit aut esse tenetur nisi repellendus,
+              reiciendis voluptatibus vitae. Eos, nemo inventore!
             </p>
           </div>
         </div>
@@ -141,19 +127,20 @@ export default function ProizvodiPage() {
       {/* KATEGORIJE */}
       <section
         id="kategorije"
-        className="scroll-mt-28 px-6 pb-28 md:px-12 lg:px-20 relative"
+        className="relative scroll-mt-28 px-6 pb-28 md:px-12 lg:px-20"
       >
         {/* <div
-					className="pointer-events-none absolute right-0 top-0 h-full w-full -z-10 opacity-20"
-					style={{
-						backgroundImage:
-							"repeating-linear-gradient(135deg, #86efac 0px, #86efac 1px, transparent 1px, transparent 32px)",
-					}}
-				/> */}
+          className="pointer-events-none absolute right-0 top-0 h-full w-full -z-10 opacity-20"
+          style={{
+            backgroundImage:
+              "repeating-linear-gradient(135deg, #86efac 0px, #86efac 1px, transparent 1px, transparent 32px)",
+          }}
+        /> */}
+
         <div className="mx-auto max-w-7xl">
-          <div className="mb-12 flex flex-wrap items-end justify-between gap-5 border-b border-blue-950/15 pb-6">
+          <div className="mb-12 flex flex-wrap items-end justify-between gap-5 border-b border-gray-300 pb-6">
             <div>
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-green-700">
+              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-700">
                 Istražite ponudu
               </span>
 
@@ -182,28 +169,23 @@ export default function ProizvodiPage() {
 
                   <div className="absolute inset-0 bg-blue-950/0 transition-colors duration-300 group-hover:bg-blue-950/10" />
 
-                  {/* Broj kategorije */}
-                  <span className="absolute left-5 top-5 bg-blue-950 px-3 py-2 text-xs font-medium text-white">
-                    {proizvod.broj}
-                  </span>
-
                   {/* Strelica */}
-                  <div className="absolute bottom-5 right-5 flex h-12 w-12 items-center justify-center bg-green text-white transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1">
+                  <div className="absolute bottom-5 right-5 flex h-12 w-12 items-center justify-center bg-blue-700 text-white transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1">
                     <ArrowUpRight size={22} />
                   </div>
                 </div>
 
                 {/* TEKST */}
                 <div className="pt-6">
-                  <h3 className="max-w-xl text-xl font-semibold leading-snug tracking-tight transition-colors duration-300 group-hover:text-green-700 md:text-2xl">
+                  <h3 className="max-w-xl text-xl font-semibold leading-snug tracking-tight transition-colors duration-300 group-hover:text-blue-700 md:text-2xl">
                     {proizvod.naziv}
                   </h3>
 
-                  <p className="mt-3 max-w-xl text-sm leading-7 text-blue-950/65 md:text-base">
+                  <p className="mt-3 max-w-xl text-sm leading-7 text-gray-600 md:text-base">
                     {proizvod.opis}
                   </p>
 
-                  <div className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-green-700">
+                  <div className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-blue-700">
                     Pogledajte proizvode
                     <ArrowUpRight
                       size={17}
@@ -218,10 +200,10 @@ export default function ProizvodiPage() {
       </section>
 
       {/* KONTAKT SEKCIJA */}
-      <section className="bg-green px-6 py-20 text-blue-950 md:px-12 lg:px-20">
+      <section className="bg-white px-6 py-20 text-gray-900 md:px-12 lg:px-20">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-8 md:flex-row md:items-center">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-950">
+            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-blue-700">
               O2 Process Solutions
             </span>
 
@@ -229,7 +211,7 @@ export default function ProizvodiPage() {
               Potrebna vam je pomoć
             </h2>
 
-            <p className="mt-4 max-w-xl leading-relaxed text-blue-950">
+            <p className="mt-4 max-w-xl leading-relaxed text-gray-600">
               Kontaktirajte nas za dodatne informacije o proizvodima i dostupnim
               rešenjima.
             </p>
@@ -237,7 +219,7 @@ export default function ProizvodiPage() {
 
           <Link
             href="/kontakt"
-            className="inline-flex shrink-0 items-center gap-5  px-7 py-4 font-semibold text-blue-950 transition-colors duration-300 hover:bg-blue-50"
+            className="inline-flex shrink-0 items-center gap-5 px-7 py-4 font-semibold text-blue-700 transition-colors duration-300 hover:bg-blue-50"
           >
             Kontaktirajte nas
             <ArrowUpRight size={20} />
