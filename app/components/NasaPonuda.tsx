@@ -19,7 +19,7 @@ const NasaPonuda = () => {
 				<div className="w-14 h-1 bg-blue-700 mx-auto mt-4" />
 			</div>
 
-			<div className="grid grid-cols-3 px-16 gap-16  w-full ">
+			<div className="grid md:grid-cols-3 px-16 gap-16  w-full ">
 				{/* <div className="px-6 pb-28 md:px-12 lg:px-20"> */}
 				<Kartica naslov="Merno-regulaciona oprema" />
 				<Kartica naslov="Industrijska Automatizacija i Sistemski Inženjering" />
@@ -32,7 +32,7 @@ const NasaPonuda = () => {
 				<Kartica naslov="Procesni Inženjering i Proizvodnja" />
 			</div>
 
-			<div className="grid grid-cols-3 pl-8">
+			<div className="grid md:grid-cols-3 pl-8">
 				<PouzdanPartner
 					naslov="Inovacije"
 					text="Koje svakodnevni posao čine lakšim"
