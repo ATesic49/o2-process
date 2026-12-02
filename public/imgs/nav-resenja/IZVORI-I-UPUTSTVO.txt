@@ -1,0 +1,49 @@
+O2 Process Solutions — Desna strana menija REŠENJA
+Sve izdvojene fotografije WebP 1600x1000px (16:10).
+
+vodosnabdevanje.webp — Vodosnabdevanje
+  Izvor: Sajam voda 2025, slajd 12 — ugrađeni vodomer/merenje protoka
+  Status: odgovara oblasti
+
+kanalizacioni-sistemi.webp — Kanalizacioni sistemi
+  Izvor: Sajam voda 2025, slajd 10 — merenje u kolektoru
+  Status: odgovara oblasti
+
+kompaktne-crpne-stanice.webp — Kompaktne crpne stanice
+  Izvor: Sajam voda 2025, slajd 33 — 3D prikaz crpne stanice
+  Status: odgovara oblasti
+
+honeywell-resenja.webp — Honeywell rešenja
+  Izvor: FHB 2024, slajd 22 — Honeywell merni instrument
+  Status: odgovara oblasti
+
+daljinski-prenos-podataka.webp — Daljinski prenos podataka
+  Izvor: FHB 2024, slajd 20 — telemetrijska instalacija
+  Status: odgovara oblasti
+
+scada.webp — SCADA
+  Izvor: FHB 2024, slajd 18 — industrijski nadzorni ekrani
+  Status: odgovara oblasti
+
+software-za-pracenje-opreme-u-mrezi.webp — Softver za praćenje opreme u mreži
+  Izvor: Sajam voda 2026, slajd 20 — nadzor mreže i upravljanje podacima
+  Status: odgovara oblasti
+
+merenje-kolicine-materijala-u-silosima.webp — Merenje količine materijala u silosima
+  Izvor: Nema odgovarajuće fotografije u dostavljenim prezentacijama; predložen Pexels izvor, nije preuzet
+  Status: nije direktna slika traženog sistema
+
+kontinualno-merenje-nivoa-mulja.webp — Kontinualno merenje nivoa mulja
+  Izvor: FHB 2024, slajd 18 — sonda/merenja u vlažnoj infrastrukturi; nije prikaz sedimentacionog bazena
+  Status: nije direktna slika traženog sistema
+
+sistem-za-pracenje-povratnog-pranja-filtera.webp — Povratno pranje filtera
+  Izvor: Sajam voda 2025, slajd 19 — ATI FilterSmart
+  Status: odgovara oblasti
+
+PREDLOG za silose (NIJE u ZIP-u, zbog nedostupnosti originalne slike za preuzimanje):
+https://www.pexels.com/photo/industrial-interior-with-large-storage-silos-37533379/
+Pexels besplatna licenca: https://www.pexels.com/legal-pages/license/
+Preuzeti tu sliku i sačuvati pod merjenje-kolicine-materijala-u-silosima.webp (TAČNO ime: merenje-kolicine-materijala-u-silosima.webp)
+
+Važno: fotografije iz prezentacija mogu imati zasebna prava vlasnika. Proveriti sa O2 pre objavljivanja.

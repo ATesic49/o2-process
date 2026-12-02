@@ -14,323 +14,176 @@ export type typeListaMeni = {
 	desno: JSX.Element;
 };
 
+import procesnaMernaOpremaImg from "@/public/imgs/nav/procesna-merna-oprema.webp";
+import upravljackoNadzorniSistemiImg from "@/public/imgs/nav/upravljacko-nadzorni-sistemi.webp";
+import plcRtuImg from "@/public/imgs/nav/plc-rtu.webp";
+import elektroOrmaniImg from "@/public/imgs/nav/upravljacki-elektro-ormani.webp";
+import dataLogeriImg from "@/public/imgs/nav/data-logeri.jpg";
+import kontroleriDisplejiFlowImg from "@/public/imgs/nav/kontroleri-displeji-flow-kompjuteri.webp";
+import regulacioniVentiliImg from "@/public/imgs/nav/regulacioni-ventili.webp";
+import tretmanOtpadnihVodaImg from "@/public/imgs/nav/tretman-otpadnih-voda-i-mulja.webp";
+import pumpeImg from "@/public/imgs/nav/pumpe.webp";
+import kompaktneCrpneStaniceImg from "@/public/imgs/nav/kompaktne-crpne-stanice.webp";
+const MegaMenuSlika = ({
+	src,
+	alt,
+	href,
+	naslov,
+}: {
+	src: any;
+	alt: string;
+	href: string;
+	naslov: string;
+}) => {
+	return (
+		<Link
+			href={href}
+			className="group block h-full w-full"
+		>
+			<div className="flex h-full min-h-[320px] flex-col overflow-hidden rounded-sm border border-[#D6D8DA] bg-white">
+				<div className="relative flex-1 overflow-hidden bg-[#F3F4F5]">
+					<Image
+						src={src}
+						alt={alt}
+						fill
+						className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+					/>
+					<div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
+				</div>
+
+				<div className="flex items-center justify-between border-t border-[#E3E5E7] px-5 py-4">
+					<div>
+						<p className="text-sm font-semibold text-[#353638]">{naslov}</p>
+						<p className="mt-1 text-xs text-[#6B6D70]">Pogledajte više</p>
+					</div>
+
+					<span className="text-xl text-[#168BAA] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
+						↗
+					</span>
+				</div>
+			</div>
+		</Link>
+	);
+};
 export const listaMenija = [
 	[
 		{
 			ime: "Procesna Merna Oprema",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline underline-offset-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline underline-offset-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src={procesnaMernaOpremaImg}
+					alt="Procesna merna oprema"
+					href="/proizvodi/procesna-merna-oprema"
+					naslov="Procesna merna oprema"
+				/>
 			),
 		},
 
 		{
 			ime: "Upravljačko-nadzorni sistemi",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src={upravljackoNadzorniSistemiImg}
+					alt="Upravljačko-nadzorni sistemi"
+					href="/proizvodi/upravljacko-nadzorni-sistemi"
+					naslov="Upravljačko-nadzorni sistemi"
+				/>
 			),
 		},
 
 		{
 			ime: "PLC-RTU",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src={plcRtuImg}
+					alt="PLC RTU"
+					href="/proizvodi/plc-rtu"
+					naslov="PLC / RTU"
+				/>
 			),
 		},
 
 		{
 			ime: "Upravljački elektro-ormani",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src={elektroOrmaniImg}
+					alt="Upravljački elektro-ormani"
+					href="/proizvodi/upravljacki-elektro-ormani"
+					naslov="Upravljački elektro-ormani"
+				/>
 			),
 		},
 
 		{
 			ime: "Data Logeri",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">Data Logeri</h3>
-
-					<p className="text-[#555759] text-sm">
-						Uređaji za automatsko sakupljanje brojnih podatka o vrednostima
-						nivoa, protoka, regulaciji ventila i merenjima pritiska u mreži.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Ovi uređaji šalju prikupljene podatke putem SMS-a, GPRS-a ili 3G-a
-						jednom ili više puta dnevno, na centralizovani sistem. Napajan
-						pomoću litijumske baterije, ovaj proizvod poseduje autonomiju od
-						nekoliko godina.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline underline-offset-2"
-						href={"/proizvodi/baterijski-data-loggeri/"}
-					>
-						Baterijski Data Logeri
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src={dataLogeriImg}
+					alt="Data logeri"
+					href="/proizvodi/data-logeri"
+					naslov="Data logeri"
+				/>
 			),
 		},
 
 		{
 			ime: "Kontroleri Displeji i Flow Kompjuteri",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Kontroleri Displeji i Flow Kompjuteri
-					</h3>
-
-					<p className="text-[#555759] text-sm">Fali tekst.</p>
-				</div>
+				<MegaMenuSlika
+					src={kontroleriDisplejiFlowImg}
+					alt="Kontroleri, displeji i flow kompjuteri"
+					href="/proizvodi/displeji-i-flow-kompjuteri"
+					naslov="Kontroleri, displeji i flow kompjuteri"
+				/>
 			),
 		},
 
 		{
 			ime: "Regulacioni Ventili",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Regulacioni Ventili
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Regulacioni ventili su pogodni za kontrolu tečnosti, gasova ili
-						pare, u industrijskim aplikacijama, istraživačkim i procesnim
-						pogonima.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Njihova kompaktna veličina čini ih idealnim izborima za injektiranje
-						aditiva, uzimanje uzoraka, hidraulične sisteme sa niskim protokom
-						ili tamo gde je precizna kontrola važan faktor ili fizička
-						ograničenja ograničavajući težinu ili veličinu ventila.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline underline-offset-2"
-						href={"/proizvodi/industrijski-regulacioni-ventili"}
-					>
-						Industrijski Regulacioni Ventili
-					</Link>
-
-					<Link
-						className="underline"
-						href={
-							"/proizvodi/ventili-za-regulaciju-pritiska-sa-dva-stepena-regulacije"
-						}
-					>
-						Ventili za regulaciju pritiska sa dva stepena regulacije
-					</Link>
-
-					<Link
-						className="underline"
-						href={
-							"/proizvodi/ventili-za-regulaciju-pritiska-sa-motornim-pogonom"
-						}
-					>
-						Ventili za regulaciju pritiska sa motornim pogonom
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src={regulacioniVentiliImg}
+					alt="Regulacioni ventili"
+					href="/proizvodi/regulacioni-ventili"
+					naslov="Regulacioni ventili"
+				/>
 			),
 		},
 
 		{
 			ime: "Oprema za Tretman Otpadnih Voda i Mulja",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Oprema za Tretman Otpadnih Voda i Mulja
-					</h3>
-
-					<p className="text-[#555759] text-sm">Fali tekst.</p>
-				</div>
+				<MegaMenuSlika
+					src={tretmanOtpadnihVodaImg}
+					alt="Oprema za tretman otpadnih voda i mulja"
+					href="/proizvodi/oprema-za-tretman-otpadnih-voda-i-viska-mulja"
+					naslov="Tretman otpadnih voda i mulja"
+				/>
 			),
 		},
 
 		{
 			ime: "Pumpe",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Naša ponuda pumpi
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Kao distributer za brendove <b>Samoa</b> i <b>Pentair Jung</b>,
-						ponosni smo što možemo da vam ponudimo širok spektar visoko
-						kvalitetnih pumpi koje zadovoljavaju različite potrebe i industrije.
-					</p>
-
-					<div className="text-[#555759] text-xs flex flex-col gap-2 ">
-						<p className="text-sm font-semibold mb-2">
-							Zašto izabrati naše pumpe?{" "}
-						</p>
-						<p>
-							<b>Kvalitet:</b> Svi naši proizvodi prolaze rigorozne testove
-							kvaliteta.
-						</p>{" "}
-						<p>
-							<b>Pouzdanost:</b> Garantujemo pouzdanost i dug vek trajanja.
-						</p>{" "}
-						<p>
-							<b>Podrška:</b> Naš tim stručnjaka je uvek dostupan za
-							konsultacije i podršku.
-						</p>
-					</div>
-				</div>
+				<MegaMenuSlika
+					src={pumpeImg}
+					alt="Pumpe"
+					href="/proizvodi/pumpe"
+					naslov="Pumpe"
+				/>
 			),
 		},
 
 		{
 			ime: "Kompaktne Crpne Stanice",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Kompaktne Crpne Stanice
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Kompaktne Crpne Stanice kompanije O2 process Solutions – O2 CPS
-						predstavljaju vrhunski proizvod koji korisnicima obezbeđuje napredne
-						funkcije i superiorne performance.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Izrađujemo CPS: kao glavne crpne stanice u manjim mestima, za delove
-						naselja, u industrijskim zonama i svim onim mestima gde otpadne vode
-						ne mogu da gravitiraju ka glavnim kanalizacionim kolektorima.
-					</p>
-				</div>
+				<MegaMenuSlika
+					src={kompaktneCrpneStaniceImg}
+					alt="Kompaktne crpne stanice"
+					href="/proizvodi/kompaktne-crpne-stanice"
+					naslov="Kompaktne crpne stanice"
+				/>
 			),
 		},
 	],
@@ -338,419 +191,112 @@ export const listaMenija = [
 	[
 		{
 			ime: "Rešenja za efikasno upravljanje u sistemu vodosnabdevanja",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/nav-resenja/vodosnabdevanje.webp"
+					alt="Rešenja za efikasno upravljanje u sistemu vodosnabdevanja"
+					href="/resenja/resenja-za-efikasno-upravljanje-u-sistemu-vodosnabdevanja"
+					naslov="Rešenja za efikasno upravljanje u sistemu vodosnabdevanja"
+				/>
 			),
 		},
-
 		{
 			ime: "Rešenja za efikasno upravljanje u kanalizacionim sistemima",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/nav-resenja/kanalizacioni-sistemi.webp"
+					alt="Rešenja za efikasno upravljanje u kanalizacionim sistemima"
+					href="/resenja/resenja-za-efikasno-upravljanje-u-kanalizacionim-sistemima"
+					naslov="Rešenja za efikasno upravljanje u kanalizacionim sistemima"
+				/>
 			),
 		},
-
-		// {
-		// 	ime: "Profilisana merna suženja prilagođena zahtevu klijenata",
-
-		// 	desno: (
-		// 		<div className="flex flex-col gap-4 ">
-		// 			<h3 className="text-[#555759]0 text-xl font-semibold">
-		// 				Procesna merna oprema
-		// 			</h3>
-
-		// 			<p className="text-[#555759] text-sm">
-		// 				Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-		// 				pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-		// 				klijenata.
-		// 			</p>
-
-		// 			<p className="-mt-4 text-[#555759] text-sm">
-		// 				Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-		// 				omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-		// 				sredine.
-		// 			</p>
-
-		// 			<Link
-		// 				className="text-sm text-[#353638] underline-2"
-		// 				href={"/proizvodi/industrijski-meraci-protoka"}
-		// 			>
-		// 				Industrijski meraci protoka
-		// 			</Link>
-
-		// 			<Link
-		// 				className="text-sm text-[#353638] underline-2"
-		// 				href={"/proizvodi/merenje-protoka"}
-		// 			>
-		// 				Merenje protoka na delimično ispunjenim cevima i kanalima
-		// 			</Link>
-		// 		</div>
-		// 	),
-		// },
-
 		{
 			ime: "Kompaktne crpne stanice",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/nav-resenja/kompaktne-crpne-stanice.webp"
+					alt="Kompaktne crpne stanice"
+					href="/resenja/kompaktne-crpne-stanice"
+					naslov="Kompaktne crpne stanice"
+				/>
 			),
 		},
-
 		{
 			ime: "Honeywell rešenja",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/nav-resenja/honeywell-resenja.webp"
+					alt="Honeywell rešenja"
+					href="/resenja/honeywell-resenja"
+					naslov="Honeywell rešenja"
+				/>
 			),
 		},
-
 		{
 			ime: "Daljinski prenos podataka",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/nav-resenja/daljinski.jpg"
+					alt="Daljinski prenos podataka"
+					href="/resenja/daljinski-prenos-podataka"
+					naslov="Daljinski prenos podataka"
+				/>
 			),
 		},
-
 		{
 			ime: "SCADA",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/nav-resenja/scada.webp"
+					alt="SCADA"
+					href="/resenja/scada"
+					naslov="SCADA"
+				/>
 			),
 		},
-
 		{
 			ime: "Software za praćenje opreme u mreži",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/nav-resenja/software-za-pracenje-opreme-u-mrezi.webp.jpeg"
+					alt="Software za praćenje opreme u mreži"
+					href="/resenja/software-za-pracenje-opreme-u-mrezi"
+					naslov="Software za praćenje opreme u mreži"
+				/>
 			),
 		},
-
 		{
 			ime: "Merenje količine materijala u silosima",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/nav-resenja/merenje-kolicine-materijala-u-silosima.webp"
+					alt="Merenje količine materijala u silosima"
+					href="/resenja/merenje-kolicine-materijala-u-silosima"
+					naslov="Merenje količine materijala u silosima"
+				/>
 			),
 		},
-
 		{
 			ime: "Kontinualno merenje nivoa mulja u sedimentacionim bazenima",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/nav-resenja/kontinualno-merenje-nivoa-mulja.webp"
+					alt="Kontinualno merenje nivoa mulja u sedimentacionim bazenima"
+					href="/resenja/kontinualno-merenje-nivoa-mulja-u-sedimentacionim-bazenima"
+					naslov="Kontinualno merenje nivoa mulja u sedimentacionim bazenima"
+				/>
 			),
 		},
-
 		{
 			ime: "Sistem za praćenje povratnog pranja filtera",
-
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/nav-resenja/sistem-za-pracenje-povratnog-pranja-filtera.webp"
+					alt="Sistem za praćenje povratnog pranja filtera"
+					href="/resenja/sistem-za-pracenje-povratnog-pranja-filtera"
+					naslov="Sistem za praćenje povratnog pranja filtera"
+				/>
 			),
 		},
 	],
@@ -761,400 +307,52 @@ export const listaMenija = [
 		{
 			ime: "Projektovanje i implementacija upravljačkih sistema",
 			desno: (
-				<div className="flex flex-col gap-4">
-					<h3 className="text-xl font-semibold text-gray-900">
-						Projektovanje i implementacija upravljačkih sistema
-					</h3>
-					<p className="text-sm text-gray-700">Fali tekst.</p>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/inzinjering/upravljacki-sistemi.webp"
+					alt="Projektovanje i implementacija upravljačkih sistema"
+					href="/inzinjering/projektovanje-i-implementacija-upravljackih-sistema"
+					naslov="Projektovanje i implementacija upravljačkih sistema"
+				/>
 			),
 		},
 		{
 			ime: "Projektovanje i izrada procesnih instalacija",
 			desno: (
-				<div className="flex flex-col gap-4">
-					<h3 className="text-xl font-semibold text-gray-900">
-						Projektovanje i izrada procesnih instalacija
-					</h3>
-					<p className="text-sm text-gray-700">Fali tekst.</p>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/inzinjering/procesne-instalacije.webp"
+					alt="Projektovanje i izrada procesnih instalacija"
+					href="/inzinjering/projektovanje-i-izrada-procesnih-instalacija"
+					naslov="Projektovanje i izrada procesnih instalacija"
+				/>
 			),
 		},
 		{
 			ime: "Konsultantske usluge",
 			desno: (
-				<div className="flex flex-col gap-4">
-					<h3 className="text-xl font-semibold text-gray-900">
-						Konsultantske usluge
-					</h3>
-					<p className="text-sm text-gray-700">Fali tekst.</p>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/inzinjering/konsultantske-usluge.webp"
+					alt="Konsultantske usluge"
+					href="/inzinjering/konsultantske-usluge"
+					naslov="Konsultantske usluge"
+				/>
 			),
 		},
 		{
 			ime: "Projektovanje, izrada i implementacija specijalnih sistema merenja",
 			desno: (
-				<div className="flex flex-col gap-4">
-					<h3 className="text-xl font-semibold text-gray-900">
-						Projektovanje, izrada i implementacija specijalnih sistema merenja
-					</h3>
-					<p className="text-sm text-gray-700">Fali tekst.</p>
-				</div>
+				<MegaMenuSlika
+					src="/imgs/inzinjering/specijalni-sistemi-merenja.webp"
+					alt="Projektovanje, izrada i implementacija specijalnih sistema merenja"
+					href="/inzinjering/projektovanje-izrada-i-implementacija-specijalnih-sistema-merenja"
+					naslov="Projektovanje, izrada i implementacija specijalnih sistema merenja"
+				/>
 			),
 		},
 	],
 
 	[],
-	// [
-	// 	{
-	// 		ime: "Honeywell",
-	// 		desno: (
-	// 			<div className="flex flex-col items-center justify-center gap-8">
-	// 				<h3 className="text-3xl font-semibold text-gray-900">Honeywell</h3>
-	// 				<Image
-	// 					src={honeywell}
-	// 					alt="Honeywell logo"
-	// 					width={280}
-	// 					height={140}
-	// 					className="h-auto max-h-36 w-auto max-w-full object-contain"
-	// 				/>
-	// 			</div>
-	// 		),
-	// 	},
-	// 	{
-	// 		ime: "BadgerMeter",
-	// 		desno: (
-	// 			<div className="flex flex-col items-center justify-center gap-8">
-	// 				<h3 className="text-3xl font-semibold text-gray-900">BadgerMeter</h3>
-	// 				<Image
-	// 					src={badger}
-	// 					alt="BadgerMeter logo"
-	// 					width={280}
-	// 					height={140}
-	// 					className="h-auto max-h-36 w-auto max-w-full object-contain"
-	// 				/>
-	// 			</div>
-	// 		),
-	// 	},
-	// 	{
-	// 		ime: "S::CAN",
-	// 		desno: (
-	// 			<div className="flex flex-col items-center justify-center gap-8">
-	// 				<h3 className="text-3xl font-semibold text-gray-900">S::CAN</h3>
-	// 				<Image
-	// 					src={scan}
-	// 					alt="S::CAN logo"
-	// 					width={280}
-	// 					height={140}
-	// 					className="h-auto max-h-36 w-auto max-w-full object-contain"
-	// 				/>
-	// 			</div>
-	// 		),
-	// 	},
-	// 	{
-	// 		ime: "ATI",
-	// 		desno: (
-	// 			<div className="flex flex-col items-center justify-center gap-8">
-	// 				<h3 className="text-3xl font-semibold text-gray-900">ATI</h3>
-	// 				<Image
-	// 					src={ati}
-	// 					alt="ATI logo"
-	// 					width={280}
-	// 					height={140}
-	// 					className="h-auto max-h-36 w-auto max-w-full object-contain"
-	// 				/>
-	// 			</div>
-	// 		),
-	// 	},
-	// 	{
-	// 		ime: "Flow-tronic",
-	// 		desno: (
-	// 			<div className="flex flex-col items-center justify-center gap-8">
-	// 				<h3 className="text-3xl font-semibold text-gray-900">Flow-tronic</h3>
-	// 				<Image
-	// 					src={flow}
-	// 					alt="Flow-tronic logo"
-	// 					width={280}
-	// 					height={140}
-	// 					className="h-auto max-h-36 w-auto max-w-full object-contain"
-	// 				/>
-	// 			</div>
-	// 		),
-	// 	},
-	// 	{
-	// 		ime: "Lacreoix",
-	// 		desno: (
-	// 			<div className="flex flex-col items-center justify-center gap-8">
-	// 				<h3 className="text-3xl font-semibold text-gray-900">Lacreoix</h3>
-	// 				<Image
-	// 					src={lacroix}
-	// 					alt="Lacreoix logo"
-	// 					width={280}
-	// 					height={140}
-	// 					className="h-auto max-h-36 w-auto max-w-full object-contain"
-	// 				/>
-	// 			</div>
-	// 		),
-	// 	},
-	// 	{
-	// 		ime: "Samoa",
-	// 		desno: (
-	// 			<div className="flex flex-col items-center justify-center gap-8">
-	// 				<h3 className="text-3xl font-semibold text-gray-900">Samoa</h3>
-	// 				<Image
-	// 					src={samoa}
-	// 					alt="Samoa logo"
-	// 					width={280}
-	// 					height={140}
-	// 					className="h-auto max-h-36 w-auto max-w-full object-contain"
-	// 				/>
-	// 			</div>
-	// 		),
-	// 	},
-	// 	{
-	// 		ime: "Jung Pumpen",
-	// 		desno: (
-	// 			<div className="flex flex-col items-center justify-center gap-8">
-	// 				<h3 className="text-3xl font-semibold text-gray-900">Jung Pumpen</h3>
-	// 				<Image
-	// 					src={jungPumpen}
-	// 					alt="Jung Pumpen logo"
-	// 					width={280}
-	// 					height={140}
-	// 					className="h-auto max-h-36 w-auto max-w-full object-contain"
-	// 				/>
-	// 			</div>
-	// 		),
-	// 	},
-	// ],
 
-	[
-		{
-			ime: "placeholder",
-
-			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
-			),
-		},
-
-		{
-			ime: "placeholder",
-
-			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">Data Logeri</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
-			),
-		},
-
-		{
-			ime: "placeholder",
-
-			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
-			),
-		},
-
-		{
-			ime: "placeholder",
-
-			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
-			),
-		},
-
-		{
-			ime: "placeholder",
-
-			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesna merna oprema
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
-			),
-		},
-
-		{
-			ime: "placeholder",
-
-			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						SAMO OBICAN DATA
-					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
-				</div>
-			),
-		},
-	],
+	[],
 	[],
 
 	[],

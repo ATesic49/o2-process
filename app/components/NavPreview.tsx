@@ -2,6 +2,11 @@ import Link from "next/link";
 import { ArrowUpRight, ImageIcon } from "lucide-react";
 import partneri from "@/public/imgs/sviPartneri.png";
 import Image from "next/image";
+import industrijeImg from "@/public/imgs/nav/industrije.webp";
+import servisImg from "@/public/imgs/nav/servis.webp";
+import oNamaImg from "@/public/imgs/nav/o-nama.webp";
+import kontaktImg from "@/public/imgs/nav/kontakt.jpg";
+
 const sekcije = [
 	{
 		naslov: "Proizvodi",
@@ -49,7 +54,16 @@ export default function NavPreview({ birac }: { birac: number }) {
 	const sekcija = sekcije[birac];
 
 	if (!sekcija) return null;
-	const slike = [null, null, partneri, null, null, null, null, null, null];
+	const slike = [
+		null,
+		null,
+		servisImg,
+		null,
+		partneri,
+		industrijeImg,
+		oNamaImg,
+		kontaktImg,
+	];
 	return (
 		<div className=" max-h-full flex-col justify-center gap-6 px-8 py-8 col-span-3  grid grid-cols-2 overflow-hidden">
 			<div>
@@ -78,14 +92,17 @@ export default function NavPreview({ birac }: { birac: number }) {
 			<div className="flex h-48 w-full items-center justify-center border border-dashed border-blue-950/20 bg-white/30">
 				{slike[birac] ? (
 					<Image
-						src={partneri}
+						src={slike[birac]}
 						alt=""
 					/>
 				) : (
-					<ImageIcon
-						size={36}
-						className="text-blue-950/25"
-					/>
+					<>
+						<ImageIcon
+							size={36}
+							className="text-blue-950/25"
+						/>
+						{birac}
+					</>
 				)}
 			</div>
 		</div>

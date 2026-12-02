@@ -1,7 +1,8 @@
 import React from "react";
+import UIzradi from "../components/UIzradi";
 
 const page = () => {
-	return <div>page</div>;
+	return <UIzradi />;
 };
 
 export default page;

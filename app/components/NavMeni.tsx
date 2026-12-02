@@ -165,7 +165,7 @@ const NavMeni = ({
 									<div>
 										{listaMenija[desnoState]
 											? listaMenija[desnoState].desno
-											: "dasd"}
+											: ""}
 									</div>
 								</>
 							) : (

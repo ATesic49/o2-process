@@ -1,0 +1,117 @@
+// Zamena za drugi array u listeMenija.tsx.
+// Pretpostavlja MegaMenuSlika komponentu iz prethodnog koda.
+// Slike raspakovati u public/imgs/nav-resenja/.
+// ZA SILOSE: prvo preuzeti Pexels sliku sa linka u IZVORI-I-UPUTSTVO.txt.
+// Putanje href proveriti prema stvarnim folderima u projektu.
+[
+  {
+    ime: "Rešenja za efikasno upravljanje u sistemu vodosnabdevanja",
+    desno: (
+      <MegaMenuSlika
+        src="/imgs/nav-resenja/vodosnabdevanje.webp"
+        alt="Rešenja za efikasno upravljanje u sistemu vodosnabdevanja"
+        href="/resenja/resenja-za-efikasno-upravljanje-u-sistemu-vodosnabdevanja"
+        naslov="Rešenja za efikasno upravljanje u sistemu vodosnabdevanja"
+      />
+    ),
+  },
+  {
+    ime: "Rešenja za efikasno upravljanje u kanalizacionim sistemima",
+    desno: (
+      <MegaMenuSlika
+        src="/imgs/nav-resenja/kanalizacioni-sistemi.webp"
+        alt="Rešenja za efikasno upravljanje u kanalizacionim sistemima"
+        href="/resenja/resenja-za-efikasno-upravljanje-u-kanalizacionim-sistemima"
+        naslov="Rešenja za efikasno upravljanje u kanalizacionim sistemima"
+      />
+    ),
+  },
+  {
+    ime: "Kompaktne crpne stanice",
+    desno: (
+      <MegaMenuSlika
+        src="/imgs/nav-resenja/kompaktne-crpne-stanice.webp"
+        alt="Kompaktne crpne stanice"
+        href="/resenja/kompaktne-crpne-stanice"
+        naslov="Kompaktne crpne stanice"
+      />
+    ),
+  },
+  {
+    ime: "Honeywell rešenja",
+    desno: (
+      <MegaMenuSlika
+        src="/imgs/nav-resenja/honeywell-resenja.webp"
+        alt="Honeywell rešenja"
+        href="/resenja/honeywell-resenja"
+        naslov="Honeywell rešenja"
+      />
+    ),
+  },
+  {
+    ime: "Daljinski prenos podataka",
+    desno: (
+      <MegaMenuSlika
+        src="/imgs/nav-resenja/daljinski-prenos-podataka.webp"
+        alt="Daljinski prenos podataka"
+        href="/resenja/daljinski-prenos-podataka"
+        naslov="Daljinski prenos podataka"
+      />
+    ),
+  },
+  {
+    ime: "SCADA",
+    desno: (
+      <MegaMenuSlika
+        src="/imgs/nav-resenja/scada.webp"
+        alt="SCADA"
+        href="/resenja/scada"
+        naslov="SCADA"
+      />
+    ),
+  },
+  {
+    ime: "Software za praćenje opreme u mreži",
+    desno: (
+      <MegaMenuSlika
+        src="/imgs/nav-resenja/software-za-pracenje-opreme-u-mrezi.webp"
+        alt="Software za praćenje opreme u mreži"
+        href="/resenja/software-za-pracenje-opreme-u-mrezi"
+        naslov="Software za praćenje opreme u mreži"
+      />
+    ),
+  },
+  {
+    ime: "Merenje količine materijala u silosima",
+    desno: (
+      <MegaMenuSlika
+        src="/imgs/nav-resenja/merenje-kolicine-materijala-u-silosima.webp"
+        alt="Merenje količine materijala u silosima"
+        href="/resenja/merenje-kolicine-materijala-u-silosima"
+        naslov="Merenje količine materijala u silosima"
+      />
+    ),
+  },
+  {
+    ime: "Kontinualno merenje nivoa mulja u sedimentacionim bazenima",
+    desno: (
+      <MegaMenuSlika
+        src="/imgs/nav-resenja/kontinualno-merenje-nivoa-mulja.webp"
+        alt="Kontinualno merenje nivoa mulja u sedimentacionim bazenima"
+        href="/resenja/kontinualno-merenje-nivoa-mulja-u-sedimentacionim-bazenima"
+        naslov="Kontinualno merenje nivoa mulja u sedimentacionim bazenima"
+      />
+    ),
+  },
+  {
+    ime: "Sistem za praćenje povratnog pranja filtera",
+    desno: (
+      <MegaMenuSlika
+        src="/imgs/nav-resenja/sistem-za-pracenje-povratnog-pranja-filtera.webp"
+        alt="Sistem za praćenje povratnog pranja filtera"
+        href="/resenja/sistem-za-pracenje-povratnog-pranja-filtera"
+        naslov="Sistem za praćenje povratnog pranja filtera"
+      />
+    ),
+  },
+]
