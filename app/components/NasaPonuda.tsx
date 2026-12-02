@@ -32,7 +32,7 @@ const NasaPonuda = () => {
 				<Kartica naslov="Procesni Inženjering i Proizvodnja" />
 			</div>
 
-			<div className="grid md:grid-cols-3 pl-8">
+			<div className="md:grid md:grid-cols-3 pl-8">
 				<PouzdanPartner
 					naslov="Inovacije"
 					text="Koje svakodnevni posao čine lakšim"
