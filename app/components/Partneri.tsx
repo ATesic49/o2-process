@@ -5,6 +5,9 @@ import honey from "@/public/imgs/PartnerHoneywell.jpeg";
 import lac from "@/public/imgs/lacroix.jpg";
 import scan from "@/public/imgs/PartnerScan.jpeg";
 import flow from "@/public/imgs/PartnerFlow.jpeg";
+import ati from "@/public/imgs/ati.png";
+import jungPumpen from "@/public/imgs/jung-pumpen.png";
+import samoa from "@/public/imgs/samoa.png";
 const partners = [
 	{
 		name: "Honeywell",
@@ -26,17 +29,35 @@ const partners = [
 		href: "https://www.s-can.at",
 	},
 	{
-		name: "Lacroix",
-		image: lac,
-		description: "Daljinski nadzor i upravljanje.",
-		href: "https://www.lacroix-group.com",
+		name: "ATI",
+		image: ati,
+		description: "Merila protoka.",
+		href: "https://www.badgermeter.com/products/water-quality-monitoring/ati/",
 	},
-
 	{
 		name: "Flow-Tronic",
 		image: flow,
 		description: "Merila protoka.",
 		href: "https://www.flow-tronic.com",
+	},
+	{
+		name: "Lacroix",
+		image: lac,
+		description: "Daljinski nadzor i upravljanje.",
+		href: "https://www.lacroix-group.com",
+	},
+	{
+		name: "Jung Pumpen",
+		image: jungPumpen,
+		description: "Daljinski nadzor i upravljanje.",
+		href: "https://www.jung-pumpen.de/en/",
+	},
+	{
+		name: "samoa",
+
+		image: samoa,
+		description: "Daljinski nadzor i upravljanje.",
+		href: "https://www.samoaindustrial.com/en",
 	},
 ];
 
@@ -49,7 +70,7 @@ export default function Partners() {
 						Naši partneri
 					</h2>
 
-					<div className="w-14 h-1 bg-green-300 mx-auto mt-4" />
+					<div className="w-14 h-1 bg-blue-700 mx-auto mt-4" />
 				</div>
 
 				<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">

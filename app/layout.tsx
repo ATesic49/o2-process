@@ -5,6 +5,8 @@ import localFont from "next/font/local";
 import NavBar from "./components/NavBar";
 import Footer from "./Footer";
 import MobileNav from "./components/MobileNav";
+import { FooterProvider } from "./FooterProvider";
+import ConditionalFooter from "./ConditionalFooter";
 const aptos = localFont({
 	src: [
 		{
@@ -58,11 +60,14 @@ export default function RootLayout({
 			<body
 				className={` ${aptos.className} ${oswald.variable}  antialiased bg-gray-50 brightness-95`}
 			>
-				<MobileNav />
+				<FooterProvider>
+					<MobileNav />
 
-				<NavBar />
-				{children}
-				<Footer />
+					<NavBar />
+
+					{children}
+					<ConditionalFooter />
+				</FooterProvider>
 			</body>
 		</html>
 	);
