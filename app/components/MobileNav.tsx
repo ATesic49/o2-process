@@ -35,7 +35,7 @@ function handleSlug(text: string): string {
 }
 
 function handleCategorySlug(text: string): string {
-	if (text === "inženjering") return "inzinjering";
+	if (text === "inženjering") return "inzenjering";
 	return handleSlug(text);
 }
 
@@ -51,12 +51,15 @@ export default function MobileNav() {
 		setAktivna(null);
 	}, [pathname]);
 
-	// Zaključavanje scroll-a i Escape taster
+	// Zaključavanje pozadinskog scroll-a i Escape taster
 	useEffect(() => {
 		if (!otvoren) return;
 
-		const previous = document.body.style.overflow;
+		const previousBody = document.body.style.overflow;
+		const previousHtml = document.documentElement.style.overflow;
+
 		document.body.style.overflow = "hidden";
+		document.documentElement.style.overflow = "hidden";
 
 		const handleEscape = (event: KeyboardEvent) => {
 			if (event.key === "Escape") {
@@ -68,7 +71,8 @@ export default function MobileNav() {
 		window.addEventListener("keydown", handleEscape);
 
 		return () => {
-			document.body.style.overflow = previous;
+			document.body.style.overflow = previousBody;
+			document.documentElement.style.overflow = previousHtml;
 			window.removeEventListener("keydown", handleEscape);
 		};
 	}, [otvoren]);
@@ -92,7 +96,7 @@ export default function MobileNav() {
 	const aktivnaLista = aktivna !== null ? listaMenija[aktivna] : null;
 
 	return (
-		<header className="sticky top-0 z-50 bg-gray-700 text-white lg:hidden">
+		<header className="fixed left-0 top-0 z-50 w-full bg-gray-700 text-white lg:hidden">
 			{/* GORNJI NAVBAR */}
 			<div className="relative z-20 flex h-16 items-center justify-between border-b border-white/10 px-6">
 				<Link
@@ -156,9 +160,10 @@ export default function MobileNav() {
 						animate={{ opacity: 1, y: 0 }}
 						exit={{ opacity: 0, y: -15 }}
 						transition={{ duration: 0.22 }}
-						className="fixed inset-x-0 bottom-0 top-16 z-10 overflow-y-auto overscroll-contain bg-gray-200 text-gray-900"
+						className="fixed inset-x-0 bottom-0 top-16 z-10 h-[calc(100dvh-4rem)] overflow-y-auto overscroll-y-contain bg-gray-200 text-gray-900 touch-pan-y [-webkit-overflow-scrolling:touch]"
+						style={{ WebkitOverflowScrolling: "touch" }}
 					>
-						<div className="flex min-h-full flex-col px-6 py-8">
+						<div className="flex min-h-full flex-col px-6 pt-8 pb-[calc(2rem+env(safe-area-inset-bottom))]">
 							<AnimatePresence
 								mode="wait"
 								initial={false}

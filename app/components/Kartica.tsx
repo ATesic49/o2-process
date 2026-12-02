@@ -14,7 +14,7 @@ const Kartica = ({
 	trece?: string;
 }) => {
 	return (
-		<div className="grid grid-cols-1 gap-x-8 gap-y-14 border-2 aspect-[5/6]  border-gray-900/60  relative">
+		<div className="grid grid-cols-1 gap-x-8 gap-y-14  border-2 aspect-[5/6] mb-8 md:mb-0 border-gray-900/60  relative">
 			<Link
 				href={href ? href : "/"}
 				className="group block"
