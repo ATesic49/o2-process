@@ -21,7 +21,7 @@ const sekcije = [
 	{
 		naslov: "Inženjering",
 		opis: "Projektovanje i implementacija tehničkih rešenja prilagođenih specifičnim zahtevima vašeg postrojenja.",
-		href: "/inzinjering",
+		href: "/inzenjering",
 	},
 	{
 		naslov: "Partneri",

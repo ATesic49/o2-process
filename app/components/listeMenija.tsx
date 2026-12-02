@@ -756,82 +756,54 @@ export const listaMenija = [
 	],
 
 	[],
+
 	[
 		{
-			ime: "Sistemski Inženjering",
-
+			ime: "Projektovanje i implementacija upravljačkih sistema",
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Sistemski Inženjering
+				<div className="flex flex-col gap-4">
+					<h3 className="text-xl font-semibold text-gray-900">
+						Projektovanje i implementacija upravljačkih sistema
 					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
+					<p className="text-sm text-gray-700">Fali tekst.</p>
 				</div>
 			),
 		},
 		{
-			ime: "Procesni Inženjering",
-
+			ime: "Projektovanje i izrada procesnih instalacija",
 			desno: (
-				<div className="flex flex-col gap-4 ">
-					<h3 className="text-[#555759]0 text-xl font-semibold">
-						Procesni Inženjering
+				<div className="flex flex-col gap-4">
+					<h3 className="text-xl font-semibold text-gray-900">
+						Projektovanje i izrada procesnih instalacija
 					</h3>
-
-					<p className="text-[#555759] text-sm">
-						Mi smo pouzdan partner, koji primenom vrhunske tehnologije, povećava
-						pouzdanost, produktivnost i profitabilnost proizvodnih procesa naših
-						klijenata.
-					</p>
-
-					<p className="-mt-4 text-[#555759] text-sm">
-						Pomoću inovativnih rešenja i sofisticiranih procesnih merenja
-						omogućavamo postizanje vrhunskih rezultata i očuvanje životne
-						sredine.
-					</p>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/industrijski-meraci-protoka"}
-					>
-						Industrijski meraci protoka
-					</Link>
-
-					<Link
-						className="text-sm text-[#353638] underline-2"
-						href={"/proizvodi/merenje-protoka"}
-					>
-						Merenje protoka na delimično ispunjenim cevima i kanalima
-					</Link>
+					<p className="text-sm text-gray-700">Fali tekst.</p>
+				</div>
+			),
+		},
+		{
+			ime: "Konsultantske usluge",
+			desno: (
+				<div className="flex flex-col gap-4">
+					<h3 className="text-xl font-semibold text-gray-900">
+						Konsultantske usluge
+					</h3>
+					<p className="text-sm text-gray-700">Fali tekst.</p>
+				</div>
+			),
+		},
+		{
+			ime: "Projektovanje, izrada i implementacija specijalnih sistema merenja",
+			desno: (
+				<div className="flex flex-col gap-4">
+					<h3 className="text-xl font-semibold text-gray-900">
+						Projektovanje, izrada i implementacija specijalnih sistema merenja
+					</h3>
+					<p className="text-sm text-gray-700">Fali tekst.</p>
 				</div>
 			),
 		},
 	],
+
 	[],
 	// [
 	// 	{
